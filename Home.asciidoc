@@ -5,6 +5,7 @@ El proyecto tiene como objetivo...
 Contiene la siguiente información:
 
 Integrantes del proyecto:
+
 - https://github.com/srodriguezc/uoc/wiki/Integrantes-del-proyecto[Integrantes del proyecto]
 
 - https://github.com/srodriguezc/uoc/wiki/Descripción-de-ficheros[Descripción de ficheros]
