@@ -16,18 +16,18 @@ El objetivo es tratar un dataset que recoge los datos de una encuesta sobre aspe
 
 En relación con ello, en esta wiki se recoge la siguiente información:
 
-- https://github.com/srodriguezc/uoc/wiki/Integrantes-del-proyecto[Integrantes del proyecto]
+- https://github.com/srodriguezc/uoc/wiki/Integrantes-del-proyecto [Integrantes del proyecto]
 
-- https://github.com/srodriguezc/uoc/wiki/Descripción-de-ficheros[Descripción de ficheros]
+- https://github.com/srodriguezc/uoc/wiki/Descripción-de-ficheros [Descripción de ficheros]
 
-- https://github.com/srodriguezc/uoc/wiki/Respuestas-a-las-Preguntas[Respuestas a las preguntas]
+- https://github.com/srodriguezc/uoc/wiki/Respuestas-a-las-Preguntas [Respuestas a las preguntas]
 
-- https://github.com/srodriguezc/uoc/wiki/Documentación[Documentación]
+- https://github.com/srodriguezc/uoc/wiki/Documentación [Documentación]
 
-- https://github.com/srodriguezc/uoc/wiki/Carpeta-c%C3%B3digo-R[Carpeta código R]
+- https://github.com/srodriguezc/uoc/wiki/Carpeta-c%C3%B3digo-R [Carpeta código R]
 
-- https://github.com/srodriguezc/uoc/wiki/Fichero-CSV-con-los-datos[Fichero CSV con los datos]
+- https://github.com/srodriguezc/uoc/wiki/Fichero-CSV-con-los-datos [Fichero CSV con los datos]
 
-- https://github.com/srodriguezc/uoc/wiki/Estructura-final-del-dataset[Estructura final del dataset]
+- https://github.com/srodriguezc/uoc/wiki/Estructura-final-del-dataset [Estructura final del dataset]
 
-- https://github.com/jestebango/uoc/wiki/Observaciones[Observaciones]
+- https://github.com/jestebango/uoc/wiki/Observaciones [Observaciones]
