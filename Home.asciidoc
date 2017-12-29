@@ -16,11 +16,11 @@ El objetivo es tratar un dataset que recoge los datos de una encuesta sobre aspe
 
 En relación con ello, en esta wiki se recoge la siguiente información:
 
--https://github.com/srodriguezc/uoc/wiki/Integrantes-del-proyecto[Integrantes del proyecto]
+- https://github.com/srodriguezc/uoc/wiki/Integrantes-del-proyecto[Integrantes del proyecto]
 
--https://github.com/srodriguezc/uoc/wiki/Descripción-de-ficheros[Descripción de ficheros]
+- https://github.com/srodriguezc/uoc/wiki/Descripción-de-ficheros[Descripción de ficheros]
 
-- https://github.com/srodriguezc/uoc/wiki/Respuestas-a-las-Preguntas [Respuestas a las preguntas]
+- https://github.com/srodriguezc/uoc/wiki/Respuestas-a-las-Preguntas[Respuestas a las preguntas]
 
 - https://github.com/srodriguezc/uoc/wiki/Documentación [Documentación]
 
