@@ -1,10 +1,6 @@
-# [Carpeta /src](https://github.com/jestebango/uoc/tree/master/src)
+# [Carpeta /Codigo R](https://github.com/srodriguezc/uoc/tree/master/Codigo%20R)
 
-* extractDGOJ.py:					extrae operadores con licencia
-* scrapCamaras.py: 				        extrae delegaciones
-* scrapWiki.R:						extrae datos censales
-* TwitterEmpresasJuego.R	                        extrae las variables de Twitter
-
+*Practica 2Codigo.Rmd
 El código final que se ha utilizado es el siguiente:
 
 Los códigos con los que se ha generado el dataset se han elaborado en lenguaje Python y R.
