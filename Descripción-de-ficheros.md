@@ -1,5 +1,5 @@
 # [Carpeta /Analisis](https://github.com/srodriguezc/uoc/tree/master/Analisis)
-* Practica 2Codigo+Texto.Rmd                  Código R con la justificación de cada paso y conclusiones
+* Practica 2Codigo+Texto.Rmd              Código R con la justificación de cada paso y conclusiones
 * Practica_2Codigo+Texto.pdf                  Código R con la justificación de cada paso y conclusiones en formato .pdf
 
 # [Carpeta /Codigo R](https://github.com/srodriguezc/uoc/tree/master/Codigo%20R)
