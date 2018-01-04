@@ -178,9 +178,6 @@ Por tanto, del total de observaciones nos quedamos con 1240.
 
 
 ## 3.	Análisis de los datos 
-
-![Imagen que identifica este dataset](https://github.com/jestebango/uoc/blob/master/img/ImagenFinalJuego.png)
-
  
 ### 3.1. Selección de los grupos de datos que se quieren analizar/comparar
 
@@ -236,10 +233,62 @@ No debemos olvidar que la transformación entre los diferentes tipos de datos es
 factores que dan lugar a esta situación son: <br>
 -Mismo tipo de dato con transformación en diferente tamaño.<br>
 -Transformación con cota de exactitud diferente.<br>
-En el caso que nos ocupa todas las variables están definidas de forma correcta. En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
+En el caso que nos ocupa todas las variables están definidas de forma correcta. 
 
+En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
+En la variable Gender obtenemos los siguientes niveles que nos incitan a un estudio más en detalle de los datos atípicos para esta variable
+[1] "A little about you"
+[2] "Agender"
+[3] "All"
+[4] "Androgyne"
+[5] "cis-female/femme"
+[6] "Cis Female"
+[7] "cis male"
+[8] "Cis Male"
+[9] "Cis Man"
+[10] "Enby"
+[11] "f"
+[12] "F"
+[13] "femail"
+[14] "Femake"
+[15] "female"
+[16] "Female"
+[17] "Female "
+[18] "Female (cis)"
+[19] "Female (trans)"
+[20] "fluid"
+[21] "Genderqueer"
+[22] "Guy (-ish) ^_^"
+[23] "m"
+[24] "M"
+[25] "Mail"
+[26] "maile"
+[27] "Make"
+[28] "Mal"
+[29] "male"
+[30] "Male"
+[31] "Male-ish"
+[32] "Male "
+[33] "Male (CIS)"
+[34] "male leaning androgynous"
+[35] "Malr"
+[36] "Man"
+[37] "msle"
+[38] "Nah"
+[39] "Neuter"
+[40] "non-binary"
+[41] "ostensibly male, unsure what that really means"
+[42] "p"
+[43] "queer"
+[44] "queer/she/they"
+[45] "something kinda male?"
+[46] "Trans-female"
+[47] "Trans woman"
+[48] "woman"
+[49] "Woman"
+Realizamos una comparativa entre la Mención mental en entrevista laboral y la Mención física en entrevista laboral.
+
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img2.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
