@@ -8,7 +8,7 @@ Autores y componentes del grupo:
 Índice<br>
 **[1. Descripción del dataset](#1-descripción-del-dataset--por-que-es-importante-y-que-preguntaproblema-pretende-responder)<br>**
 **[2. Limpieza de los datos](#2-limpieza-de-los-datos)<br>**
-_[2.1 Selección de los datos de interés a analizar](#2.1-subt%C3%ADtulo-del-dataset)<br>_
+_[2.1 Selección de los datos de interés a analizar](#21-selección-de-los-datos-de-interés-a-analizar-cuáles-son-los-campos-más-relevantes-para-responder-al-problema)<br>_
 _[2.2 Ceros, elementos vacíos y valores extremos](#2.2-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
 **[3. Análisis de los datos](#3imagen-que-identifica-dataset-visualmente)<br>**
 _[3.1 Selección de los grupos de datos a analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
