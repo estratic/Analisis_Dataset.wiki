@@ -237,7 +237,7 @@ En el caso que nos ocupa todas las variables están definidas de forma correcta.
 
 En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
-En la variable Gender obtenemos los siguientes niveles que nos incitan a un estudio más en detalle de los datos atípicos para esta variable
+En la variable Gender obtenemos los siguientes niveles que nos incitan a un estudio más en detalle de los datos atípicos para esta variable:
 [1] "A little about you"
 [2] "Agender"
 [3] "All"
@@ -287,9 +287,19 @@ En la variable Gender obtenemos los siguientes niveles que nos incitan a un estu
 [47] "Trans woman"
 [48] "woman"
 [49] "Woman"
+<br>
 Realizamos una comparativa entre la Mención mental en entrevista laboral y la Mención física en entrevista laboral.
-
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img2.tiff)
+
+Para la variable cuantitativa Age estudiamos los valores del mínimo, Q1, Mediana, Media, Q3 y máximo, cuyo valor es respectivamente: 18.00,   27.00,   31.00,   32.08,   36.00,   72.00. 
+Y de los siguientes indicadores:<br>
+* Media_Age: 32.076739
+* Mediana_Age: 31.000000
+* Media_Recortada_Age: 31.655723
+* Desviacion_estandar_Age: 7.288272
+* RIC_Age: 9.000000
+* Desviacion_Absoluta_Mediana_Age: 5.930400<br>
+De igual forma realizamos la representación del Box-Plot.
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img5.tiff)
