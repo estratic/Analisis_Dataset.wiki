@@ -184,7 +184,8 @@ Por tanto, del total de observaciones nos quedamos con 1240.
  
 ### 3.1. Selección de los grupos de datos que se quieren analizar/comparar
 
-Vamos a investigar:
+Vamos a investigar:<br>
+
 -El hecho de recibir tratamiento tiene algo que ver con la edad, es decir, si existen diferencias en la variable Age según la variable treatment (Tratamiento)<br>
 -Dependiendo de la edad del individuo como percibe este el hecho de que la organización de igual importancia a la salud mental vs salud física, es decir, si existen diferencias en la variable Age según la variable mental_vs_physical<br>
 
