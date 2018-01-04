@@ -301,36 +301,135 @@ Y de los siguientes indicadores:<br>
 * Desviacion_Absoluta_Mediana_Age: 5.930400<br>
 De igual forma realizamos la representación del Box-Plot.
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
+Para el resto que son variables cualitativas se realiza un análisis gráfico mediante gráficos de barras, en los cuales podemos observar los niveles de cada variable y el número de observaciones que pertenece a cada uno de ellos.<br>
+Country
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
+family_history 
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img5.tiff)
+Treatment
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img6.tiff)
+work_interfere
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img7.tiff)
+no_employees
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img8.tiff)
+remote_work
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img9.tiff)
+tech_company
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img10.tiff)
+Benefits
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img11.tiff)
+care_options
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img12.tiff)
+Wellness-program
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img13.tiff)
+Seek_help
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img14.tiff)
+Anonymity
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img15.tiff)
+Leave
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img16.tiff)
+Mental_health_consequence
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img17.tiff)
+Phys_health_consequence
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img18.tiff)
+coworkers
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img19.tiff)
+supervisor
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img20.tiff)
+mental_health_interview
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img21.tiff)
+Phys_health_interview
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img22.tiff)
+mental_vs_physical
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img23.tiff)
+obs_consequence
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img24.tiff)
+
+En varias de las variables hay un porcentaje relevante de observaciones que indican incertidumbre de los propios encuestados, por lo que el análisis debería tomarse con cautela. Ello nos ayudaría a sacar conclusiones a priori sobre los observados, dado que muestra un grado de incertidumbre del sujeto, pero no permite extraer otras conclusiones sobre el entorno que pretendemos analizar.<br>
+
+Teníamos previsto realizar análisis de regresión logística para buscar la probabilidad e influencia entre las diferentes variables. Sin embargo, a la vista del análisis de los datos previo visto gráficamente, entendemos que en los mismo hay importantes carencias que, en aspectos que van desde la adecuada representatividad de la muestra hasta el control de respuestas que se ha observado, podrían implicar la invalidez de cualquier análisis.<br>
+
+Entendemos que es especialmente positivo para esta práctica, en este caso, la comprobación de la importancia del reprocesado y preparación de los datos y comprobación y validación de las respuestas en la muestra en relación con aspectos como la validez de las observaciones, niveles, o representatividad, así como sus valores. Ello nos ha permitido que -antes de entrar a hacer análisis estadísticos más avanzados para extraer conclusiones-, (ya que pueden por si mismos asegurar los posteriores pasos a tratar en el análisis, (como podría ser otras pruebas más avanzadas, como regresión logistica, por ejemplo) podamos comprender la importancia del análisis de los datos en la muestra para garantizar su validez desde la recogida del dato. Lejos de ser un aspecto accesorio, ha resultado ser crítico. Desafortunadamente esto por otro lado, impide entrar a realizar análisis más profundos para responder a la pregunta que habíamos planteado.
+Teniendo en cuenta que los grupos de datos que vamos estudiar corresponde a:<br>
+1.Dependiendo de la edad del individuo como percibe el hecho de que la organización de igual importancia a la salud mental vs salud física.
+2.El hecho de recibir tratamiento tiene algo que ver con la edad
+
+Comenzamos con el grupo 1 para ello realizamos los siguientes estudios
+
+Un análisis de la normalidad de la variable cuantitativa Age:
+* Calculo de la media: 32.11452
+* Cálculo de la mediana: 31
+* Cálculo de los cinco números de Tukey para Age. Mínimo:1; Q1:27; Mediana:31; Q3:36; Máximo:72
+
+Gráfico boxplot para Age
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img25.tiff)
+
+En un gráfico de Boxplot podemos estudiar la simetría, detectar outlier e incluso contrastar algunas hipótesis de la distribución. El gráfico fracciona los datos en 4 partes de igual frecuencia, es decir, cada grupo contiene mas o menos el mismo número de observaciones. Pero la ocupación de estos es diferente.El primer grupo(desde el valor mas pequeño hasta Q1) los valores de la variable Age va desde 18 hasta 27. El último grupo va (desde Q3 hasta el máximo valor) desde 36 hasta 72. Podemos observar que la longitud desde el mínimo hasta Q1 es diferente a la de Q3 al máximo, por lo que podemos decir que no existe simetria con respecto a la mediana, por tanto podemos hablar de asimetria. El 50% de los individuos observados tienen Age entre Q1 y Q3.<br>
+
+Realizamos una representación de un histograma y superponemos una curva normal o función de densidad estimada para que se pueda ver la forma de la gráfica. Representamos el histograma de la variable Age de la muestra. Para calcular el número de clases que necesitamos realizamos el siguiente cálculo k=1+3,3*log(n) ó k=\sqrt(n). El número de intervalos correspondientes Age es 35.
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img26.tiff)
+Calculamos la función de densidad de para finalmente superponerla sobre el histograma anteriormente representado
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img27.tiff)
+Vamos a utilizar también el gráfico de los cuantiles teóricos (Gráficos Q-Q). Estos consisten en la comparación de los cuantiles de la distribución observada con los cuartiles teóricos de la distribución normal. Cuanto más se asemejen a una normal, más alineados están los puntos a una recta.
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img28.tiff)
+Para el estudio de la normalidad utilizamos el test de Kolmogorov-Smirnov, donde obtenemos D = 0.087147, p-value = 1.322e-08
+alternative hypothesis: two-sided. Como ya hemos dicho anteriormente el test de Kolmogorov-Smirnov acepta que conoce la media y varianza poblacional, lo que hace que dicho test sea conservador y poco potente. 
+
+Así tenemos el test de Lilliefors, en este caso se acepta que la media y la varianza son desconocidas. Donde obteneos
+D = 0.087147, p-value < 2.2e-16.
+Podemos tener en cuenta también el test de normalidad de Jarque-Bera, este no pide estimación de los parámetros con los que podemos caracterizar una normal. Este lo que hace es saber lo que se alejan los coeficientes de asimetría y curtosis de una distribución normal, obteniendo JB = 392.78, p-value < 2.2e-16.
+
+Procedemos a rechazar la hipótesis nula de normalidad ya que en todos los test obtenemos un p-valor<0.05. Pero no debemos olvidar que el Teorema del Limite Central permite simplificar los requisitos de normalidad cuando las muestras son grandes, como es el caso.
+
+Realizamos la transformación √(√1/Age) y con ella calculamos su correspondiente función de densidad y la superposición de esta sobre su histograma:
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img29.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img30.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img31.tiff)
+Observamos los resultados del test de Lillie para dicha transformación, obteniendo D = 0.043067, p-value = 1.264e-05. 
+Donde continuamos rechazando la hipótesis nula de normalidad ya que p-valor<0.05
+Por tanto, continuaremos con los datos orígenes sin tener en cuenta la transformada.
+
+
+A continuación, estudiamos la homogeneidad de la varianza u homocedasticidad, se está considerando que la varianza es constante en los diferentes niveles.
+Tenemos diferentes test para evaluar la distribución de la varianza. En todos ellos estamos considerando como hipótesis nula que la varianza es la misma en todos los grupos y como hipótesis alternativa que no lo es.
+
+Al tener muestras de diferentes tamaños utilizaremos el test de Bartlett, aunque teniendo en cuenta los resultados anteriormente no sería el más idóneo ya que este es muy sensible si no existe normalidad, obteniendo Bartlett's K-squared = 0.00013167, df = 2, p-value = 0.9999
+
+Podemos concluir que el test no hay diferencias significativas entre las varianzas de los dos grupos, p-valor>0.05
+Gráficamente también lo podemos visualizar
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img32.tiff)
+
+Vamos a continuar observando si existe diferencias significativas según la edad del individuo de haber recibido o no tratamiento.
+Omitimos el análisis de normalidad para la variable Age ya que se ha realizado anteriormente.
+A continuación, procedemos a estudiar la homogeneidad de la varianza u homocedasticidad, obteniendo Bartlett's K-squared = 4.2709, df = 1, p-value = 0.03877.
+
+Debido a que el pvalor<0.05 podemos concluir que si hay diferencias significativas entre las varianzas de los dos grupos.
+Grafica también lo podemos observar
+
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img33.tiff)
+
+En el caso de estudio de la edad teniendo en cuenta si han recibido tratamiento o no relacionado con la salud mental aplicamos el equivalente no paramétrico de ANOVA, la prueba de Kruskal-Wallis, ya que no se cumple la condición de homocedasticidad, obteniendo Kruskal-Wallis chi-squared = 6.9616, df = 1, p-value = 0.008328.
+
+Como el p-valor es menor de 0.05 podemos concluir que hay diferencias significativas entre el hecho de haber tenido o no tratamiento relacionado con la salud mental.
+
+En el caso de la edad teniendo en cuenta si consideran que la organización da mayor importancia a la salud mental que a la física. Se cumple la asunción de homocedasticidad por este motivo continuamos con el estudio ANOVA de un factor (one-way ANOVA o independent samples ANOVA), obteniendo:
+
+Terms:
+                mental_vs_physical Residuals
+Sum of Squares               61.69  65790.05
+Deg. of Freedom                  2      1237
+
+Residual standard error: 7.292816
+Estimated effects may be unbalanced
+
+                    Df Sum Sq Mean Sq F value Pr(>F)
+mental_vs_physical    2     62   30.85    0.58   0.56
+Residuals          1237  65790   53.19          
+
+En este caso no hemos encontrado ningún cambio significativo de la variable mental_vs_physical ya que el p-valor ha sido mayor que 0.05
+
+Se guarda todos los cambios en un fichero.
+
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img34.tiff)
 
 
