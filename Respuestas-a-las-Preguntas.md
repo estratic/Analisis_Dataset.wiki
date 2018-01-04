@@ -436,7 +436,17 @@ Se guarda todos los cambios en un fichero.
 
 ## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
 
+Una primera aproximación a la respuesta de nuestra pregunta, podría ser la que viene derivada de la comparación en un contexto de entrevista laboral, de trabajo entre la enfermedad física y mental, así como la comparativa de consecuencias negativas por hablar de salud mental con el empleador.<br>
 
+Si tenemos en cuenta que los encuestados consideran que las respuestas sobre consecuencias de hablar de salud mental vs física con el empleador son (quizá 477, No 490, Sí 292) versus (quizá 273, no 925 y si 61), para el ámbito mental y físico, respectivamente y que asimismo los encuestados en una entrevista de trabajo y en relación con la salud mental vs física son (quizá 207, No 1008, Sí 44) versus (Quizá 557, No 500, Si 202), para el ámbito mental y físico, respectivamente, tal y como se aprecia en los gráficos previos, podríamos inducir cierta condición de estigmatización de la enfermedad mental, versus enfermedad física. <br>
+
+También, podemos concluir que hay diferencia significativa en la edad según en algún momento haya recibido tratamiento relacionado con la salud mental.<br>
+
+De igual modo podemos concluir que no hay diferencia significativa en la edad según considera el individuo que la organización o empresa da mayor importancia a la salud mental frente a la salud física.<br>
+
+Por otra parte, el grado de incertidumbre que los datos presentan en muchas de las respuestas de los encuestados apuntarían a la falta de conocimiento del sujeto; es decir, no solo a aspectos externos derivados del entorno de trabajo o la organización, sino también a aspectos de voluntad o interés asociados al propio sujeto encuestado, lo cual podría ser un indicador más a tener en cuenta.<br>
+
+Sin embargo, es necesario ser sumamente cautelosos al extraer esta conclusión, ya que otros factores que no aparecen en la encuesta podrían ser determinantes, como el tipo de trabajo objetivo, el perfil del encuestado y el tipo de trabajo que desempeña, etc. ya que esto podría condicionar la respuesta. Si, además, tenemos en cuenta las observaciones realizadas a lo largo de la práctica sobre los datos, como la relativa al número de observaciones por país, o la relativa a la variable work_interfere, debemos concluir que los resultados no permiten responder al problema o pregunta planteada, por varios motivos, a los que hemos llegado a partir del análisis de los datos. Entendemos que existen errores importantes en el diseño del proceso para la obtención de los datos, debido a la falta de completitud del mismo. Derivado de ello, y a partir de los datos extraídos, el conjunto de datos presenta un problema de validez de la muestra y no permite responder a la pregunta.
 
 ## 6. Código
 
