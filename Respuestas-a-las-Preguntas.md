@@ -240,9 +240,43 @@ En el caso que nos ocupa todas las variables están definidas de forma correcta.
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
 
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img2.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img5.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img6.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img7.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img8.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img9.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img10.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img11.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img12.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img13.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img14.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img15.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img16.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img17.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img18.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img19.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img20.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img21.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img22.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img23.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img24.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img25.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img26.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img27.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img28.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img29.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img30.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img31.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img32.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img33.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img34.tiff)
+
+
+
+
 ## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
 
 
