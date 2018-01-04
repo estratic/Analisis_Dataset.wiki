@@ -1,10 +1,9 @@
-# Práctica Web Scraping<sup>[1](#footnote1)</sup> 
+# Práctica de Análisis de Datos 
 
 Componentes del grupo:
 
 	María Sonia Rodríguez Cepedano
 	Carlos E. Jiménez Gómez
-	José Luis Esteban González
 			
 Índice<br>
 **[1. Título del dataset](#1-t%C3%ADtulo-del-dataset)<br>**
@@ -381,4 +380,3 @@ Puede accederse al dataset en formato CSV en el siguiente link: [operadoresDGOJT
 <br>
 <br>
 <br>
-<a name="footnote1">1</a>: Nota importante: en este documento se recogen las respuestas a todas las preguntas y puntos de la práctica. Sin embargo, en puntos como el último (10), es necesario acceder físicamente a los ficheros. Asimismo, para apreciar otros detalles, es necesario hacer una ampliación sobre el fichero original. Es necesario, asimismo, tener en cuenta las incidencias y problemáticas con las que el equipo se ha encontrado a lo largo del desarrollo de la práctica. Por ello, para el acceso a toda la documentación, nos remitimos en su defecto a los diferentes componentes (archivos, imágenes, código, etc.) incorporados en el sitio del equipo en Github del que se proporciona [este link](https://github.com/jestebango/uoc) y, asimismo, sugerimos leer el informe donde se documenta de forma sistematizada el proyecto, incluyendo aspectos de especial interés sobre el desarrollo del mismo. Se puede acceder a él desde este [link de acceso al informe del proyecto](https://github.com/jestebango/uoc/blob/master/documentacion.pdf).
