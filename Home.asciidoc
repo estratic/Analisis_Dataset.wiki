@@ -1,4 +1,4 @@
-Esta es la Wiki de la práctica de Análisis de Datos de la asignatura Tipología del Máster UOC en Data Science. El objetivo es tratar un dataset que recoge los datos de una encuesta sobre aspectos de salud mental en el puesto de trabajo, realizada en 2014. 
+Esta es la Wiki de la práctica de Análisis de Datos de la asignatura "Tipología y Ciclo de Vida de los Datos" del Máster UOC en Data Science. El objetivo es tratar un dataset que recoge los datos de una encuesta sobre aspectos de salud mental en el puesto de trabajo, realizada en 2014. 
 
 En relación con ello, en esta wiki se recoge la siguiente información:
 
