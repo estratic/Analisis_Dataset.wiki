@@ -1,7 +1,6 @@
 # [Carpeta /Codigo R](https://github.com/srodriguezc/uoc/tree/master/Codigo%20R)
 
-*Practica 2Codigo.Rmd
-El código final que se ha utilizado en lenguaje R es el siguiente:
+El código final que se ha utilizado en lenguaje R y que se encuentra en el fichero Practica 2Codigo.Rmd es el siguiente:
 ```R
 library(knitr)
 library(rockchalk)
