@@ -8,12 +8,12 @@ Autores y componentes del grupo:
 Índice<br>
 **[1. Descripción del dataset](#1-descripción-del-dataset--por-que-es-importante-y-que-preguntaproblema-pretende-responder)<br>**
 **[2. Limpieza de los datos](#2-limpieza-de-los-datos)<br>**
-_[2.1 Selección de los datos de interés a analizar](#21-selección-de-los-datos-de-interés-a-analizar-cuáles-son-los-campos-más-relevantes-para-responder-al-problema)<br>_
-_[2.2 Ceros, elementos vacíos y valores extremos](#2.2-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
+_[2.1. Selección de los datos de interés a analizar](#21-selección-de-los-datos-de-interés-a-analizar-cuáles-son-los-campos-más-relevantes-para-responder-al-problema)<br>_
+_[2.2. Ceros, elementos vacíos y valores extremos](#2.2-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
 **[3. Análisis de los datos](#3imagen-que-identifica-dataset-visualmente)<br>**
-_[3.1 Selección de los grupos de datos a analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.2 Comprobación de la normalidad y homogeneidad de la varianza](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.3 Aplicación de pruebas estadísticas para comparar grupos de datos](#21-subt%C3%ADtulo-del-dataset)<br>_
+_[3.1. Selección de los grupos de datos a analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
+_[3.2. Comprobación de la normalidad y homogeneidad de la varianza](#21-subt%C3%ADtulo-del-dataset)<br>_
+_[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#21-subt%C3%ADtulo-del-dataset)<br>_
 **[4. Representación de resultados ](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>**
 **[5. Resolución del problema a partir de los resultados obtenidos](#5contenido)<br>**
 **[6. Código](#9-código)<br>**
@@ -25,11 +25,11 @@ _[3.3 Aplicación de pruebas estadísticas para comparar grupos de datos](#21-su
 
 
 ## 2. Limpieza de los datos	
-### 2.1 Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?
+### 2.1. Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?
 
 
 
-### 2.2 ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos? 
+### 2.2. ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos? 
 
 
 
@@ -38,11 +38,11 @@ _[3.3 Aplicación de pruebas estadísticas para comparar grupos de datos](#21-su
 ![Imagen que identifica este dataset](https://github.com/jestebango/uoc/blob/master/img/ImagenFinalJuego.png)
 
  
-### 3.1 Selección de los grupos de datos que se quieren analizar/comparar
+### 3.1. Selección de los grupos de datos que se quieren analizar/comparar
 
-### 3.2 Comprobación de la normalidad y homogeneidad de la varianza. Si es necesario (y posible), aplicar transformaciones que normalicen los datos
+### 3.2. Comprobación de la normalidad y homogeneidad de la varianza. Si es necesario (y posible), aplicar transformaciones que normalicen los datos
 
-### 3.3 Aplicación de pruebas estadísticas 
+### 3.3. Aplicación de pruebas estadísticas 
 
 ## 4.	Representación de los resultados a partir de tablas y gráficas
 
