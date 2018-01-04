@@ -5,6 +5,8 @@ Autores y componentes del grupo:
 	María Sonia Rodríguez Cepedano
 	Carlos E. Jiménez Gómez
 			
+El contenido de esta página está extraído del archivo original elaborado por los autores, que puede descargarse [en esta página](https://github.com/srodriguezc/uoc/tree/master/Documento%20Respuestas).
+
 Índice<br>
 **[1. Descripción del dataset](#1-descripción-del-dataset--por-que-es-importante-y-que-preguntaproblema-pretende-responder)<br>**
 **[2. Limpieza de los datos](#2-limpieza-de-los-datos)<br>**
