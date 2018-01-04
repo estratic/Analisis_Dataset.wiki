@@ -14,9 +14,9 @@ _[2.2. Ceros, elementos vacíos y valores extremos](#22-los-datos-contienen-cero
 _[3.1. Selección de los grupos de datos a analizar/comparar](#31-selección-de-los-grupos-de-datos-que-se-quieren-analizarcomparar)<br>_
 _[3.2. Comprobación de la normalidad y homogeneidad de la varianza](#32-comprobación-de-la-normalidad-y-homogeneidad-de-la-varianza-si-es-necesario-y-posible-aplicar-transformaciones-que-normalicen-los-datos)<br>_
 _[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#33-aplicación-de-pruebas-estad%C3%ADsticas)<br>_
-**[4. Representación de resultados ](#4representación-de-los-resultados-a-partir-de-tablas-y-gráficas<br>**
-**[5. Resolución del problema a partir de los resultados obtenidos](#5resolución-del-problema-a-partir-de-los-resultados-obtenidos-cuáles-son-las-conclusiones-los-resultados-permiten-responder-al-problema<br>**
-**[6. Código](#6-código<br>**
+**[4. Representación de resultados ](#4representación-de-los-resultados-a-partir-de-tablas-y-gráficas)<br>**
+**[5. Resolución del problema a partir de los resultados obtenidos](#5resolución-del-problema-a-partir-de-los-resultados-obtenidos-cuáles-son-las-conclusiones-los-resultados-permiten-responder-al-problema)<br>**
+**[6. Código](#6-código)<br>**
 
 		 
  
