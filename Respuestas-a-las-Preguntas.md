@@ -244,7 +244,7 @@ No debemos olvidar que la transformación entre los diferentes tipos de datos es
 En el caso que nos ocupa todas las variables están definidas de forma correcta. 
 
 En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img1.png)
 En la variable Gender obtenemos los siguientes niveles que nos incitan a un estudio más en detalle de los datos atípicos para esta variable:
 [1] "A little about you"
 [2] "Agender"
@@ -297,7 +297,7 @@ En la variable Gender obtenemos los siguientes niveles que nos incitan a un estu
 [49] "Woman"
 <br>
 Realizamos una comparativa entre la Mención mental en entrevista laboral y la Mención física en entrevista laboral.
-![](https://github.com/srodriguezc/uoc/blob/master/img/img2.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img2.png)
 
 Para la variable cuantitativa Age estudiamos los valores del mínimo, Q1, Mediana, Media, Q3 y máximo, cuyo valor es respectivamente: 18.00,   27.00,   31.00,   32.08,   36.00,   72.00. 
 Y de los siguientes indicadores:<br>
@@ -308,51 +308,50 @@ Y de los siguientes indicadores:<br>
 * RIC_Age: 9.000000
 * Desviacion_Absoluta_Mediana_Age: 5.930400<br>
 De igual forma realizamos la representación del Box-Plot.
-![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img3.png)
 Para el resto que son variables cualitativas se realiza un análisis gráfico mediante gráficos de barras, en los cuales podemos observar los niveles de cada variable y el número de observaciones que pertenece a cada uno de ellos.<br>
 Country
-![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1%20(1)%20-%20copia.png)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img4.png)
 family_history 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img5.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img5.png)
 Treatment
-![](https://github.com/srodriguezc/uoc/blob/master/img/img6.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img6.png)
 work_interfere
-![](https://github.com/srodriguezc/uoc/blob/master/img/img7.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img7.png)
 no_employees
-![](https://github.com/srodriguezc/uoc/blob/master/img/img8.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img8.png)
 remote_work
-![](https://github.com/srodriguezc/uoc/blob/master/img/img9.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img9.png)
 tech_company
-![](https://github.com/srodriguezc/uoc/blob/master/img/img10.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img10.png)
 Benefits
-![](https://github.com/srodriguezc/uoc/blob/master/img/img11.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img11.png)
 care_options
-![](https://github.com/srodriguezc/uoc/blob/master/img/img12.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img12.png)
 Wellness-program
-![](https://github.com/srodriguezc/uoc/blob/master/img/img13.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img13.png)
 Seek_help
-![](https://github.com/srodriguezc/uoc/blob/master/img/img14.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img14.png)
 Anonymity
-![](https://github.com/srodriguezc/uoc/blob/master/img/img15.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img15.png)
 Leave
-![](https://github.com/srodriguezc/uoc/blob/master/img/img16.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img16.png)
 Mental_health_consequence
-![](https://github.com/srodriguezc/uoc/blob/master/img/img17.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img17.png)
 Phys_health_consequence
-![](https://github.com/srodriguezc/uoc/blob/master/img/img18.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img18.png)
 coworkers
-![](https://github.com/srodriguezc/uoc/blob/master/img/img19.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img19.png)
 supervisor
-![](https://github.com/srodriguezc/uoc/blob/master/img/img20.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img20.png)
 mental_health_interview
-![](https://github.com/srodriguezc/uoc/blob/master/img/img21.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img21.png)
 Phys_health_interview
-![](https://github.com/srodriguezc/uoc/blob/master/img/img22.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img22.png)
 mental_vs_physical
-![](https://github.com/srodriguezc/uoc/blob/master/img/img23.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img23.png)
 obs_consequence
-![](https://github.com/srodriguezc/uoc/blob/master/img/img24.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img24.png)
 
 En varias de las variables hay un porcentaje relevante de observaciones que indican incertidumbre de los propios encuestados, por lo que el análisis debería tomarse con cautela. Ello nos ayudaría a sacar conclusiones a priori sobre los observados, dado que muestra un grado de incertidumbre del sujeto, pero no permite extraer otras conclusiones sobre el entorno que pretendemos analizar.<br>
 
@@ -371,18 +370,18 @@ Un análisis de la normalidad de la variable cuantitativa Age:
 * Cálculo de los cinco números de Tukey para Age. Mínimo:1; Q1:27; Mediana:31; Q3:36; Máximo:72
 
 Gráfico boxplot para Age
-![](https://github.com/srodriguezc/uoc/blob/master/img/img25.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img25.png)
 
 En un gráfico de Boxplot podemos estudiar la simetría, detectar outlier e incluso contrastar algunas hipótesis de la distribución. El gráfico fracciona los datos en 4 partes de igual frecuencia, es decir, cada grupo contiene mas o menos el mismo número de observaciones. Pero la ocupación de estos es diferente.El primer grupo(desde el valor mas pequeño hasta Q1) los valores de la variable Age va desde 18 hasta 27. El último grupo va (desde Q3 hasta el máximo valor) desde 36 hasta 72. Podemos observar que la longitud desde el mínimo hasta Q1 es diferente a la de Q3 al máximo, por lo que podemos decir que no existe simetria con respecto a la mediana, por tanto podemos hablar de asimetria. El 50% de los individuos observados tienen Age entre Q1 y Q3.<br>
 
 Realizamos una representación de un histograma y superponemos una curva normal o función de densidad estimada para que se pueda ver la forma de la gráfica. Representamos el histograma de la variable Age de la muestra. Para calcular el número de clases que necesitamos realizamos el siguiente cálculo k=1+3,3*log(n) ó k=\sqrt(n). El número de intervalos correspondientes Age es 35.
-![](https://github.com/srodriguezc/uoc/blob/master/img/img26.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img26.png)
 Calculamos la función de densidad de para finalmente superponerla sobre el histograma anteriormente representado
-![](https://github.com/srodriguezc/uoc/blob/master/img/img27.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img27.png)
 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img28.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img28.png)
 Vamos a utilizar también el gráfico de los cuantiles teóricos (Gráficos Q-Q). Estos consisten en la comparación de los cuantiles de la distribución observada con los cuartiles teóricos de la distribución normal. Cuanto más se asemejen a una normal, más alineados están los puntos a una recta.
-![](https://github.com/srodriguezc/uoc/blob/master/img/img29.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img29.png)
 Para el estudio de la normalidad utilizamos el test de Kolmogorov-Smirnov, donde obtenemos D = 0.087147, p-value = 1.322e-08
 alternative hypothesis: two-sided. Como ya hemos dicho anteriormente el test de Kolmogorov-Smirnov acepta que conoce la media y varianza poblacional, lo que hace que dicho test sea conservador y poco potente. 
 
@@ -394,9 +393,9 @@ Procedemos a rechazar la hipótesis nula de normalidad ya que en todos los test 
 
 Realizamos la transformación √(√1/Age) y con ella calculamos su correspondiente función de densidad y la superposición de esta sobre su histograma:
 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img30.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img31.tiff)
-![](https://github.com/srodriguezc/uoc/blob/master/img/img32.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img30.png)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img31.png)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img32.png)
 Observamos los resultados del test de Lillie para dicha transformación, obteniendo D = 0.043067, p-value = 1.264e-05. 
 Donde continuamos rechazando la hipótesis nula de normalidad ya que p-valor<0.05
 Por tanto, continuaremos con los datos orígenes sin tener en cuenta la transformada.
@@ -409,7 +408,7 @@ Al tener muestras de diferentes tamaños utilizaremos el test de Bartlett, aunqu
 Podemos concluir que el test no hay diferencias significativas entre las varianzas de los dos grupos, p-valor>0.05
 Gráficamente también lo podemos visualizar
 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img33.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img33.png)
 
 Vamos a continuar observando si existe diferencias significativas según la edad del individuo de haber recibido o no tratamiento.
 Omitimos el análisis de normalidad para la variable Age ya que se ha realizado anteriormente.
@@ -418,7 +417,7 @@ A continuación, procedemos a estudiar la homogeneidad de la varianza u homoceda
 Debido a que el pvalor<0.05 podemos concluir que si hay diferencias significativas entre las varianzas de los dos grupos.
 Grafica también lo podemos observar
 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img34.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img34.png)
 
 En el caso de estudio de la edad teniendo en cuenta si han recibido tratamiento o no relacionado con la salud mental aplicamos el equivalente no paramétrico de ANOVA, la prueba de Kruskal-Wallis, ya que no se cumple la condición de homocedasticidad, obteniendo Kruskal-Wallis chi-squared = 6.9616, df = 1, p-value = 0.008328.
 
