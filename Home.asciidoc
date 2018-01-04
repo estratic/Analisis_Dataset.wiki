@@ -12,6 +12,7 @@ En relación con ello, en esta wiki se recoge la siguiente información:
 
 - https://github.com/srodriguezc/uoc/wiki/Fichero-CSV-con-los-datos[Fichero CSV con los datos]
 
+-https://github.com/srodriguezc/uoc/wiki/Analisis [Analisis]
 Llevaremos a cabo sobre el dataset las siguientes tareas:
 
 * Descripción del dataset, importancia y pregunta/problema al que pretende responder.
