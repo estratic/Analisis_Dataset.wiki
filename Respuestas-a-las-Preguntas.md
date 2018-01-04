@@ -370,8 +370,10 @@ Realizamos una representación de un histograma y superponemos una curva normal 
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img26.tiff)
 Calculamos la función de densidad de para finalmente superponerla sobre el histograma anteriormente representado
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img27.tiff)
-Vamos a utilizar también el gráfico de los cuantiles teóricos (Gráficos Q-Q). Estos consisten en la comparación de los cuantiles de la distribución observada con los cuartiles teóricos de la distribución normal. Cuanto más se asemejen a una normal, más alineados están los puntos a una recta.
+
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img28.tiff)
+Vamos a utilizar también el gráfico de los cuantiles teóricos (Gráficos Q-Q). Estos consisten en la comparación de los cuantiles de la distribución observada con los cuartiles teóricos de la distribución normal. Cuanto más se asemejen a una normal, más alineados están los puntos a una recta.
+![](https://github.com/srodriguezc/uoc/blob/master/img/img29.tiff)
 Para el estudio de la normalidad utilizamos el test de Kolmogorov-Smirnov, donde obtenemos D = 0.087147, p-value = 1.322e-08
 alternative hypothesis: two-sided. Como ya hemos dicho anteriormente el test de Kolmogorov-Smirnov acepta que conoce la media y varianza poblacional, lo que hace que dicho test sea conservador y poco potente. 
 
@@ -382,13 +384,13 @@ Podemos tener en cuenta también el test de normalidad de Jarque-Bera, este no p
 Procedemos a rechazar la hipótesis nula de normalidad ya que en todos los test obtenemos un p-valor<0.05. Pero no debemos olvidar que el Teorema del Limite Central permite simplificar los requisitos de normalidad cuando las muestras son grandes, como es el caso.
 
 Realizamos la transformación √(√1/Age) y con ella calculamos su correspondiente función de densidad y la superposición de esta sobre su histograma:
-![](https://github.com/srodriguezc/uoc/blob/master/img/img29.tiff)
+
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img30.tiff)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img31.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img32.tiff)
 Observamos los resultados del test de Lillie para dicha transformación, obteniendo D = 0.043067, p-value = 1.264e-05. 
 Donde continuamos rechazando la hipótesis nula de normalidad ya que p-valor<0.05
 Por tanto, continuaremos con los datos orígenes sin tener en cuenta la transformada.
-
 
 A continuación, estudiamos la homogeneidad de la varianza u homocedasticidad, se está considerando que la varianza es constante en los diferentes niveles.
 Tenemos diferentes test para evaluar la distribución de la varianza. En todos ellos estamos considerando como hipótesis nula que la varianza es la misma en todos los grupos y como hipótesis alternativa que no lo es.
@@ -397,7 +399,8 @@ Al tener muestras de diferentes tamaños utilizaremos el test de Bartlett, aunqu
 
 Podemos concluir que el test no hay diferencias significativas entre las varianzas de los dos grupos, p-valor>0.05
 Gráficamente también lo podemos visualizar
-![](https://github.com/srodriguezc/uoc/blob/master/img/img32.tiff)
+
+![](https://github.com/srodriguezc/uoc/blob/master/img/img33.tiff)
 
 Vamos a continuar observando si existe diferencias significativas según la edad del individuo de haber recibido o no tratamiento.
 Omitimos el análisis de normalidad para la variable Age ya que se ha realizado anteriormente.
@@ -406,7 +409,7 @@ A continuación, procedemos a estudiar la homogeneidad de la varianza u homoceda
 Debido a que el pvalor<0.05 podemos concluir que si hay diferencias significativas entre las varianzas de los dos grupos.
 Grafica también lo podemos observar
 
-![](https://github.com/srodriguezc/uoc/blob/master/img/img33.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img34.tiff)
 
 En el caso de estudio de la edad teniendo en cuenta si han recibido tratamiento o no relacionado con la salud mental aplicamos el equivalente no paramétrico de ANOVA, la prueba de Kruskal-Wallis, ya que no se cumple la condición de homocedasticidad, obteniendo Kruskal-Wallis chi-squared = 6.9616, df = 1, p-value = 0.008328.
 
@@ -429,10 +432,6 @@ Residuals          1237  65790   53.19
 En este caso no hemos encontrado ningún cambio significativo de la variable mental_vs_physical ya que el p-valor ha sido mayor que 0.05
 
 Se guarda todos los cambios en un fichero.
-
-![](https://github.com/srodriguezc/uoc/blob/master/img/img34.tiff)
-
-
 
 
 ## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
