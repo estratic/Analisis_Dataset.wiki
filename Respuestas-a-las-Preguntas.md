@@ -313,6 +313,7 @@ De igual forma realizamos la representación del Box-Plot.
 Para el resto que son variables cualitativas se realiza un análisis gráfico mediante gráficos de barras, en los cuales podemos observar los niveles de cada variable y el número de observaciones que pertenece a cada uno de ellos.<br>
 Country
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img4.tiff)
+![](https://github.com/srodriguezc/uoc/blob/master/img/img1%20(1)%20-%20copia.png)
 family_history 
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img5.tiff)
 Treatment
