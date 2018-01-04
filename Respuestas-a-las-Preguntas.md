@@ -8,62 +8,52 @@ Autores y componentes del grupo:
 Índice<br>
 **[1. Descripción del dataset](#1-descripción-del-dataset--por-que-es-importante-y-que-preguntaproblema-pretende-responder)<br>**
 **[2. Limpieza de los datos](#2-limpieza-de-los-datos)<br>**
-_[2.1 Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[2.2 ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos?](#22-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
+_[2.1 Selección de los datos de interés a analizar](#2.1-subt%C3%ADtulo-del-dataset)<br>_
+_[2.2 Ceros, elementos vacíos y valores extremos](#2.2-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
 **[3. Análisis de los datos](#3imagen-que-identifica-dataset-visualmente)<br>**
-_[3.1 Selección de los grupos de datos que se quieren analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.2 Comprobación de la normalidad y homogeneidad de la varianza. Si es necesario (y posible), aplicar transformaciones que normalicen los datos](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.3 Aplicación de pruebas estadísticas (tantas como sea posible) para comparar los grupos de datos](#21-subt%C3%ADtulo-del-dataset)<br>_
-**[4. Representación de los resultados a partir de tablas y gráficas](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>**
-**[5. Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?](#5contenido)<br>**
+_[3.1 Selección de los grupos de datos a analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
+_[3.2 Comprobación de la normalidad y homogeneidad de la varianza](#21-subt%C3%ADtulo-del-dataset)<br>_
+_[3.3 Aplicación de pruebas estadísticas para comparar grupos de datos](#21-subt%C3%ADtulo-del-dataset)<br>_
+**[4. Representación de resultados ](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>**
+**[5. Resolución del problema a partir de los resultados obtenidos](#5contenido)<br>**
 **[6. Código](#9-código)<br>**
 
 		 
  
 ## 1.	 Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?
 
-El juego de azar no depende de la suerte a nivel económico y social.
+
 
 ## 2. Limpieza de los datos	
-### 2.1 Subtítulo del Dataset
+### 2.1 Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?
 
-Los participantes no necesitan ni habilidad ni inteligencia. El ganar o el perder depende exclusivamente de la suerte.
 
-### 2.2 Descripción ágil del conjunto de datos por el subtítulo 
 
-En la última década ha resurgido la creación en España de empresas cuya actividad más destacadas es el juego en todas sus modalidades: apuestas deportivas, loterías, etc. Algunos de estos formatos tienen una gran acogida a nivel social. 
-Por este motivo surgió, dependiendo de la Secretaria de Estado de Hacienda, la dirección General de Ordenación del juego. La cual se hace eco de un juego responsable entre la población. A este mismo organismo se le encargó un estudio para analizar los factores de riesgo en los trastornos derivados del juego donde la manifestación más clara son las adicciones.
+### 2.2 ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos? 
 
-En dicho estudio se identifican los trastornos del juego de una muestra de afectados de diferentes regiones geográficas a nivel nacional, procedentes de 28 centros de salud y con diferentes niveles socioeconómicos donde un 92,4% de la muestra son hombres con una media de edad de 43 años.
 
-Dicho estudio señala que los factores predictores de una mayor gravedad en el trastorno son:
-* Hombres: Empleados, solteros y con algún problema de salud.
-* Mujeres: Sin empleo, sin pareja, con cierta edad y beneficios sociales.
 
-Respecto a las preferencias de juego con mayor prevalencia y en orden decreciente han sido:
-* Hombres: máquinas tragaperras, loterías, quinielas, salas de juego, loterías instantáneas y apuestas por Internet.
-* Mujeres: máquinas tragaperras, loterías y bingos.
-
-A partir de las conclusiones de este estudio se puede deducir que, si las actividades de las empresas prestadoras de estos servicios crecen, y llevan aparejado un crecimiento de beneficios, también se incrementarán las posibilidades de que los trastornos analizados derivados del juego aumenten en un futuro y puedan visualizarse en los próximos estudios.
-
-En este sentido hay que tener en cuenta el último estudio realizado por la Dirección General de Ordenación del juego, en el que se recoge el hecho de que, durante el año 2016, se declararon como ingresos por las empresas del sector más de 35.000 millones de euros. De los cuales 10.000 millones de euros pertenecen al negocio online y 25.000 millones de euros al negocio tradicional. Ello permite poder realizar una comparativa entre los ingresos de este sector, y otros sectores de relieve como la banca o los seguros, implicando un peso destacado en el cómputo del PIB, de mucho mayor relieve que otros como el sector primario o el cultural.
-
-Si se tienen en cuenta los ingresos netos, queda claro que el relacionado con el negocio online mejora de forma fulminante, aunque aún es superado notablemente por el negocio tradicional. Sin lugar a dudas la parte más importante de este negocio tradicional corresponde a las loterías. Parte de estos ingresos corresponden a los 3 millones de ludópatas esporádicos.
-
-El aumento del negocio online se centra principalmente en la rapidez con que un jugador obtiene un premio de forma casi inmediata en lugar de una espera a cambio de un premio superior. El jugador asociado a este estilo de juego corresponde a varones con dos intervalos de edad de 23 a 44 años y un segundo intervalo mayores de 56 cuyo estatus laboral es fijo. Aunque según se produce un ascenso en la ludopatía debemos incluir también a personas desempleadas.
-
-Pero, asimismo, no se debe perder de vista el potencial mercado que se abre a las empresas de juego a través de los nuevos canales electrónicos, y el alcance a un mayor grupo de personas a través de las redes sociales. La Sociedad de la Información trae consigo un abanico de posibilidades para las empresas de juego que, desde el márketing, hasta nuevos modelos de negocio, tiene un potencial impacto en un mayor número de personas.
-
-## 3.	Imagen que identifica al dataset visualmente 
+## 3.	Análisis de los datos 
 
 ![Imagen que identifica este dataset](https://github.com/jestebango/uoc/blob/master/img/ImagenFinalJuego.png)
 
  
-## 4.	Contexto. ¿Cuál es la materia del conjunto de datos?
+### 3.1 Selección de los grupos de datos que se quieren analizar/comparar
+
+### 3.2 Comprobación de la normalidad y homogeneidad de la varianza. Si es necesario (y posible), aplicar transformaciones que normalicen los datos
+
+### 3.3 Aplicación de pruebas estadísticas 
+
+## 4.	Representación de los resultados a partir de tablas y gráficas
 
 La materia de este conjunto no es otro que las empresas de juego de azar, con/sin actividad en el negocio on-line, cada vez es mayor su presencia y actividad en las redes sociales como Twitter. Las empresas orientan su actividad a un público objetivo específico. En este caso, las empresas de juego en España tienen, cada vez más, un terreno abonado en las redes sociales, dado que es allí donde su potencial público objetivo se encuentra también hoy día. Ello es más relevante, si cabe, dado que, con la globalización y el uso de internet, el juego online es una creciente fuente de ingresos de estas empresas, con un volumen sumamente importante. Es por ello, por lo que hemos considerado fundamental explorar la actividad de estas empresas en las redes sociales y más concretamente en Twitter.
 
-## 5.	Contenido
+## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
+
+
+
+## 6. Código
+
 ### 5.1 ¿Qué campos incluye?
  La tabla de campos de las variables es la siguiente:
 
