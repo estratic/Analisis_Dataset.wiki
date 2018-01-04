@@ -9,14 +9,14 @@ Autores y componentes del grupo:
 **[1. Descripción del dataset](#1-descripción-del-dataset--por-que-es-importante-y-que-preguntaproblema-pretende-responder)<br>**
 **[2. Limpieza de los datos](#2-limpieza-de-los-datos)<br>**
 _[2.1. Selección de los datos de interés a analizar](#21-selección-de-los-datos-de-interés-a-analizar-cuáles-son-los-campos-más-relevantes-para-responder-al-problema)<br>_
-_[2.2. Ceros, elementos vacíos y valores extremos](#2.2-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
-**[3. Análisis de los datos](#3imagen-que-identifica-dataset-visualmente)<br>**
-_[3.1. Selección de los grupos de datos a analizar/comparar](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.2. Comprobación de la normalidad y homogeneidad de la varianza](#21-subt%C3%ADtulo-del-dataset)<br>_
-_[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#21-subt%C3%ADtulo-del-dataset)<br>_
-**[4. Representación de resultados ](#4contexto-cuál-es-la-materia-del-conjunto-de-datos)<br>**
-**[5. Resolución del problema a partir de los resultados obtenidos](#5contenido)<br>**
-**[6. Código](#9-código)<br>**
+_[2.2. Ceros, elementos vacíos y valores extremos](#22-los-datos-contienen-ceros-o-elementos-vac%C3%ADos-y-valores-extremos-cómo-gestionarás-cada-uno-de-estos-casos)<br>_
+**[3. Análisis de los datos](#3análisis-de-los-datos)<br>**
+_[3.1. Selección de los grupos de datos a analizar/comparar](#31-selección-de-los-grupos-de-datos-que-se-quieren-analizarcomparar)<br>_
+_[3.2. Comprobación de la normalidad y homogeneidad de la varianza](#32-comprobación-de-la-normalidad-y-homogeneidad-de-la-varianza-si-es-necesario-y-posible-aplicar-transformaciones-que-normalicen-los-datos)<br>_
+_[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#33-aplicación-de-pruebas-estad%C3%ADsticas)<br>_
+**[4. Representación de resultados ](#4representación-de-los-resultados-a-partir-de-tablas-y-gráficas<br>**
+**[5. Resolución del problema a partir de los resultados obtenidos](#5resolución-del-problema-a-partir-de-los-resultados-obtenidos-cuáles-son-las-conclusiones-los-resultados-permiten-responder-al-problema<br>**
+**[6. Código](#6-código<br>**
 
 		 
  
@@ -54,314 +54,298 @@ La materia de este conjunto no es otro que las empresas de juego de azar, con/si
 
 ## 6. Código
 
-### 5.1 ¿Qué campos incluye?
- La tabla de campos de las variables es la siguiente:
-
-| Variable | Característica  | ejemplo |
-| :---------- | :----------  | :---------- | 
-| Nombre | Nombre de la empresa (puede tener múltiples delegaciones / franquicias) con las que comparte las licencias  | Codere Online, SAU  |
-| Licencias | Licencias singulares obtenidas para cada tipología. Puede estar vacío (‘Sin licencia vigente’), lo que indica que está extinguida  | Ruleta, Black Jack,... |
-| Dominios | Sitios web donde opera la empresa ofreciendo el servicio para el que tiene licencia. Puede no tener ningún dominio o varios (0,n)  | 'www.codere.es',... | 
-| Usuario Twitter | El usuario @...  | CodereApuestas | 
-| statusesCount | Actividad del usuario, incluyendo retweets  | 14213 | 
-| FollowersCount | Seguidores del usuario  | 22267 |
-| friendsCount | Usuarios a los que sigue  | 0 | 
-| Created | Fecha de creación del usuario  | 2012-11-19 13:00:41 |
-| ListedCount | Listas públicas del que el usuario es parte  | 69 |
-					
-Los campos que se incluye en el dataset son:
-- Nombre. Nombre de las empresas.
-- Licencias. Licencias obtenidas sobre el tipo de juego de azar que gestiona
-- Dominios. En caso de tener licencia para servicio web, sería el dominio sobre el cual opera.
-- Usuario Twitter. Usuarios de la red social Twitter
-- Statusses Count. Actividad del usuario, incluyendo retweets
-- Followers Count. Seguidores del usuario
-
-### 5.2 ¿Cuál es el periodo de tiempo de los datos y cómo se han recogido?
-
-Las variables Nombre, Licencias y Dominios sale directamente de la Dirección General de Ordenación del Juego (DGOJ). Esta institución es un órgano de la Secretaria de Estado de Hacienda que regula, licencia, vigila, controla e incluso puede llegar a multar todo lo relacionado con el juego de azar, independientemente de la plataforma en la cual se desarrolle. La temporalidad para estos datos corresponde al cierre del año (2016). 
-
-Las variables Usuario Twitter, Statusses Count, Followers Count vienen de la red social Twitter, a través de las que se mide la presencia en ella de las empresas de juego de azar y el rango de tiempo hasta Octubre de 2017.
-
-El scraping se ha realizado directamente desde la web de la Dirección General de Ordenación del Juego (DGOJ).
-En el caso de la búsqueda en Twitter, no se impone limitación de tiempo, aunque se recoge la fecha de inicio o creación del usuario, ya que lo que nos interesa es el volumen acumulado de dicha actividad a fecha de hoy.
-
-Para la extracción de los datos, se comienza por el scraping de la Dirección General de Ordenación del Juego. En la página web http://www.ordenacionjuego.es/es/operadores/buscar aparece la información de forma estructurada, cada tipo de juego de azar requiere una licencia con este hecho se realiza la consulta hasta obtener 53 empresas dedicadas al juego de azar con su correspondiente licencia y plataforma on-line en caso de existir.
-
-A partir de este grupo de empresas extraemos la información de Twitter anteriormente especificada. Para la recogida de los datos hemos creado en primer lugar una API (Juego) a través del sitio para desarrolladores de Twitter, como instrumento a utilizar en la exploración y extracción dentro de Twitter.
-		
-## 6. Agradecimientos
-
-Respecto del scraping de la web, el propietario original de los datos es la Dirección General de Ordenación del juego (esta cita tiene un carácter obligatorio por las condiciones generales de uso de la propia página) que recordemos que depende del Ministerio de Hacienda y teniendo en cuenta la extracción realizada que se ha llevado a cabo a través de Twitter, todas las cuentas son abiertas, y no tienen restricciones a la recopilación de esta información, es decir, es público, en el caso de la extracción de Twitter no existe propietario de los datos. No obstante, el hecho de analizar las empresas, nos lleva a agradecer desde aquí, indirectamente, a dichas empresas la posibilidad de examinar su usuario y actividad en Twitter.
-
-Hay investigaciones realizadas anteriormente que dependen de la Federación Española de jugadores de Azar Rehabilitados Fejar.org/ludopatía/ que sumamos a nuestro agradecimiento.
-
-## 7. Inspiración. ¿Por qué es interesante este conjunto de datos? ¿Qué preguntas le gustaría responder a la comunidad?
-
-Este conjunto de dato es interesante ya que debido a la inclusión del negocio de azar de forma digital, se producen unos incrementos considerables en el número de ludópatas, debido principalmente a la facilidad de acceso a este tipo de juego y a la obtención inmediata del premio, aunque la cuantía es aún muy inferior a la de otros juegos de azar desde otras plataformas tradicionales. Recordemos que, para el jugador con trastornos ludópatas, el premio no tiene tanta importancia como el propio hecho de jugar. 
-
-Desde el punto de vista económico estas nuevas plataformas online para juegos de azar están generando ingresos muy atractivos para las empresas de este sector, las cuales, por supuesto, no dejan de invertir en esta nueva modalidad que les produce tantos beneficios.
-
-Algunas de las preguntas que le resultaría interesante a la comunidad podría ser:  
-* ¿Dónde se encuentra el equilibrio para la sociedad entre los beneficios y el aumento de usuarios con posibles trastornos ludópatas? 
-* ¿Qué patrones siguen usuarios que finalmente sufren trastornos ludópatas?
-* ¿Qué valor debería tener el premio para reducir el número de jugadas?
-* ¿Qué coste social sanitario tendrá el aumento de miembros de la comunidad con trastornos ludópatas?
-* ¿Las plataformas online propagan la deslocalización de la problemática, su reducción o  su aumento?
-
-Aunque estas preguntas resulten difíciles de responder, no olvidemos que la transformación digital de las empresas permite tener disponible multitud de datos tanto de tipo estructurados como no estructurados, por tanto, el estudio de patrones de comportamiento de los usuarios es viable y obtener respuestas de forma analítica que nos de conocimiento es posible.
-
-## 8. Licencia seleccionada
-
-La licencia considerada es CC BY-NC-SA 4.0 License.
-
-Detallamos a continuación el motivo por el cual ha sido elegido esta licencia. Para ello debemos tener en cuenta un pequeño análisis de las licencias indicadas que luego nos servirá como base a la elección del tipo de licencia.
-
-Hay que tener en cuenta que todas las licencias CC(Creative Commons) permiten derechos de autor sin restricciones pero no puede existir ningún tipo de intencionalidad comercial ni realización de modificaciones.
-
-BY permite la utilización de la información tanto para copiar, transmitir, utilizar tanto de manera visual como origen de nuevos trabajos solamente si se da constancia del autor de la información.
-
-SA Permite que sea origen de nuevos trabajos, pero estos deben tener la misma licencia que el trabajo original.
-
-NC Permite copiar, transmitir, utilizar y realizar trabajos que deriven de este, pero con una finalidad no comercial.
-
-ND Permite copiar, transmitir y utilizar, pero no realizar trabajos que deriven de este. 
-
-4.0 Corresponde a la última versión de CC, estas son utilizadas en gran medida por las jurisdicciones.
-
-Teniendo en cuenta las licencias de cada una de las páginas web que hemos accedido se considera como las más apropiada la licencia Released  Under CC  BY-NC-SA	  4.0	  License.
-
-En la página de la Dirección General de Ordenación del Juego se establece que las condiciones para la reutilización de la información que ofrece deben ser la siguiente:
-1. No se debe modificar el sentido de la información
-2. Debe citarse la fuente de los documentos objetos de la reutilización.
-3. Se debe indicar la fecha en la que se han actualizado por última vez los datos.
-4. No se debe de ninguna manera indicar que la Dirección General de la Ordenación del Juego tiene algo que ver como beneficio propio la reutilización de la información.
-5. Hay que indicar en todo momento las condiciones de reutilización de los datos.
-	
-En el caso de Twitter no ha existido restricción, ya que las cuentas no están protegidas y la actividad de los usuarios en este sentido es pública. Pero debemos tener en cuenta que la información extraída por esta página no debe tener ningún fin abusivo, de engaño o incluso que causa un mal físico o moral a ninguna persona.
-
-## 9.	 Código. 
-
-Los códigos con los que se ha generado el dataset se han elaborado en lenguaje Python y R.
-
-Para el scraping de la página web de la Dirección General de Ordenación del juego heos utilizado Python. El script utilizado es el siguiente:
-
-```python
-
-import urllib
-import ssl
-import pandas as pd
-from bs4 import BeautifulSoup
-
-# Función para devolver una cadena única separando los elementos por comas a partir de los elementos de una lista
-def lista_cadena(lista):
-    enCadena=""
-    
-    if (len(lista)==1):
-        enCadena=enCadena+lista[0]
-        
-    else:
-        for elto in lista:    
-        
-            enCadena=enCadena+elto
-            if (elto!=lic[len(lic)-1]):
-                enCadena=enCadena+','
-            
-    return enCadena   
-    
-
-# Con archivos locales guardados con el navegador
-file1 = "file:///F:\PEC1WEBSCRAPING\Buscador de Operadores _ Dirección General de Ordenación del Juego.html"
-file2 = "file:///F:\PEC1WEBSCRAPING\Buscador de Operadores _ Dirección General de Ordenación del Juego2.html"
-file3 = "file:///F:\PEC1WEBSCRAPING\Buscador de Operadores _ Dirección General de Ordenación del Juego3.html"
-
-# Creación de contexto SSL 
-ctx = ssl.create_default_context()
-ctx.check_hostname = False
-ctx.verify_mode = ssl.CERT_NONE
-
-# URL remotas
-# CONCURSOS
-url1 = "https://www.ordenacionjuego.es/es/operadores/buscar?field_got_tid=All&field_gat_tid=All&field_gct_tid=999993&field_dominio="
-# APUESTAS
-url2 = "https://www.ordenacionjuego.es/es/operadores/buscar?field_got_tid=All&field_gat_tid=999992&field_gct_tid=All&field_dominio="
-# OTROS JUEGOS
-url3 = "https://www.ordenacionjuego.es/es/operadores/buscar?field_got_tid=999991&field_gat_tid=All&field_gct_tid=All&field_dominio="
-
-urls = (url1,url2,url3)
-#urls = {file1,file2,file3}
-
-
-# CON URL REMOTA
-
-# Dos alternativas:
-#   - CASO 1: No almacenar el tipo de licencia singular (concursos, apuestas u otros)
-#   - CASO 2: Almacenar el tipo de licencia
-# NOTA: Se ha implementado sólo el CASO 1, para el caso 2 habría que crear un campo adicional para almacenar el tipo de 
-# licencia; en cada iteración un tipo diferente por lo que habría empresas repetidas con mismo nombre, url pero distintas 
-# licencias. 
-# Almacenar el tipo de licencia podría ser útil por ejemplo si se desea realizar un estudio más específico por categorías
-
-# CASO 1 (sólo es necesario un diccionario para las tres iteraciones, el diccionario no admite duplicados en el índice)
-# ---------------------------------------------------------------------------------------------------------------------
-# datURL almacena los nombres y urls 
-
-datURL = dict()
-
-for url in urls:
-    
-    pagina = urllib.request.urlopen(url,context=ctx)
-    soup = BeautifulSoup(pagina,"lxml")
-    contenidos = soup.find("div",class_="view-content").find_all("a")
-
-    for empresa in contenidos:
-        nombre = empresa.text.strip()
-        link = "https://www.ordenacionjuego.es" + empresa.get("href").strip()
-        datURL[nombre]=link
-        print(nombre,link)
-        
-#print(datURL)
-     
-# Web scraping de empresas individuales   
-# Con los resultados almacenados en el diccionario datURL, se realiza scraping sobre cada página individual de cada empresa
-
-datasetFinal = []
-
-#url1 = "file:///F:\PEC1WEBSCRAPING\Bluesblock, SA _ Dirección General de Ordenación del Juego.html"
-
-#url1="https://www.ordenacionjuego.es/es/op-antena3juegos"
-
-
-#if url1 != '':
-for url in datURL.values():
-
-    #pagina = urllib.request.urlopen(url)
-    pagina = urllib.request.urlopen(url, context=ctx)
-    soup = BeautifulSoup(pagina,"lxml")
-    contenidos = soup.find(attrs={'id':'operatorContent'})
-
-    # Campo NOMBRE
-    nombre = contenidos.find(attrs={'id':'operatorTitle'}).text.strip() # Strip para eliminar posibles espacios
-
-    # Campo LICENCIAS(SINGULARES)
-    licencias = contenidos.find(attrs={'id':'operatorSingular'}).find_all('li')
-    lic=[]
-
-    for licencia in licencias:
-    	lic.append(licencia.text)
-        
-    # Se procesa para que se almacenen con la forma Concursos,Lotería,... en una cadena de texto única 
-    # Se podrían haber almacenado como variables binarias (Concursos=Sí/No, Loterías=Sí/No,...)
-
-    campoLicencias = lista_cadena(lic)
-    
-    # Campo DOMINIOS
-    dominios = contenidos.find(attrs={'id':'opetatorBody'}).find_all('li')
-    #print(dominios)
-    dom=[]
-    #if not dominios:
-    #    dom = 'Sin_dominio'
-        
-    #else:
-    #    for dominio in dominios:
-    #    	if dominio.find('a'):
-	#           	dom.append(dominio.find('a').text)
-
-    if dominios:
-        for dominio in dominios:
-        	if dominio.find('a'):
-	           	dom.append(dominio.find('a').text)
-            
-    # Se procesan los dominios recuperados para dejarlos en una única cadena
-     
-    campoDominios = lista_cadena(dom)
-
-    # Se añaden al total de observaciones
-    
-    datasetFinal.append((nombre,campoLicencias,campoDominios))
-
-# Peculiaridades de los datos almacenados
-#   1. Licencias: puede haber operadores que al buscar en el formulario aparezcan como poseedores de licencias, pero que
-#      al acceder a su URL específica no muestren ninguna licencia (ej: antena3juegos). Si se consulta la tabla se puede ver
-#      que tiene la licencia extinguida. Se especifica como 'Sin licencia vigente'
-#   2. Dominios: en el caso de operadores que no tengan dominio, se especifica como 'Sin dominio'
-    
-# ALMACENAMIENTO EN DATAFRAME
-#df['date'] = pd.to_datetime(df['date']) # yyyy-mm-dd
-
-df = pd.DataFrame(datasetFinal, columns=['Nombre','Licencias','Dominios'])
-#df.head()
-#df.tail()
-print(df)
-df.to_csv('F:\\operadoresDGOJ.csv',index=False, encoding='utf-8')
-#df = pd.read_csv('operadores.csv',encoding='utf-8')
-
-#for valores in zip(datURL.keys(),datURL.values()):
-#    print(valores)
-```
-En el caso de la exploración de Twitter se aprovecha la potencia de las funciones ya existentes en las librerías.:
-
-* library(twitteR)
-* library(ROAuth)
-
-Las variables o atributos extraidos con twitter han sido 17:
-
-* description, describe el usuario
-* statusesCount, recoge la actividad del usuario, incluyendo retweets
-* followersCount, recoge el número de seguidores del usuario
-* favoritesCount, recoge los tweets o retweets que han sido marcados como favoritos por el usuario 
-* friendsCount, recoge el número de usuarios a los que sigue este usuario
-* url, incorpora la dirección web que ha incluido el usuario
-* name, recoge el nombre del usuario en su cuenta
-* created, indica en que fecha fue creado el usuario
-* protected, indica si los tweets e información de la cuenta está o no protegida
-* verified, indica si el usuario ha verificado la cuenta
-* screenName, indica el nombre o alias del usuario
-* location, aparece recogido si existe una localización específica de usuario           
-* lang, indica el idioma autoidentificado por el usuario
-* id, es el número de identificación único del usuario para twitter
-* listedcount, indica el número de listas públicas del que el usuario es parte
-* followRequestSent, si se ha enviado solicitud de amistad
-* profileImageUrl, sitio donde se encuentra la imagen del perfil del usuario
-
-Asimismo se crea la variable UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter. Coincide con la variable name dada por twitter.
-
-El código que ha servido para la extracción es el siguiente:
+El código final que se ha utilizado en lenguaje R y que se encuentra en el fichero "Practica 2Codigo.Rmd" es el siguiente:
 ```R
-## Twitter API  (Juego-DataScience, para la práctica)
-#Sitio de la API https://apps.twitter.com/app/14410452/show (con login twitter)
+library(knitr)
+library(rockchalk)
+library(nortest)
+library(normtest)
+library(moments)
+library(car)
+library(ggplot2)
+library(dplyr)
 
-#Carga de librerías
-library(twitteR)
-library(ROAuth)
+#Cargamos los datos
+surveyMentalHealth<-read.csv("survey.csv", sep=",",na.strings = "NA")
+#Mostramos las primeras filas
+head(surveyMentalHealth) 
 
-#Credenciales 
-clave_API <- "hashclaveAPI" # From dev.twitter.com
-clave_API_Secreta <- "hashclavesecretaAPI" # De dev.twitter.com
-token <- "hashtoken" # De dev.twitter.com
-token_secreto <- "hashtokensecreto" # De dev.twitter.com
+#Eliminación de las variables
+surveyMentalHealth$Timestamp<-NULL
+surveyMentalHealth$state<-NULL
+surveyMentalHealth$comments<-NULL
 
-# Conexión con Twitter
-setup_twitter_oauth (clave_API, clave_API_Secreta, token, token_secreto)
+#Pedimos resumen y estructura
+summary(surveyMentalHealth)
+colnames(surveyMentalHealth)
+str(surveyMentalHealth) 
 
-#Creamos lista completa para toda las empresas (tengan o no usuario de twitter)
-listadeusuarios <- c('Bluesblock, SA','CodereApuestas','Concursos_multiplataformas', 'CasinoGranMad','Eurojuego','JS2015Games', 'loterias_es', 'Suertia', 'MARCAapuestas', '888pokerSpain', 'JueggingES', 'Starvegas SA', 'Betfair_ES', 'BetwayES', 'CasinoBcnES', 'sportium', 'ijuego', 'ebingo_es','apuestasRETA','bwin_es','Paston_es','EurobetInternational','circus_es','GoldenPark_Esp','GtechSpain','bet365_es','Interwetten_Esp','Titanbet_Espana','KambiSpain','luckia_es','Marathonbet_es','merkurmagic','Paf consulting','carcaj','StarCasino_ES','PokerStarsSpain','wanabet_es','planetwin365es','Kirolbet_es','WilliamHillES','Yobingo','Casino777es','botemania','Cigagameonline','HillsideEspa_aLeisure','NetEntGamming','PrimaNetworks','PtEntretenimientoonline','enracha','BingoTombola','ventura24','vivelasuerte')
+#Número de fila del fichero. 
+nrow(surveyMentalHealth)
+sapply(surveyMentalHealth,class)
 
-#Lanzamos búsqueda datos sobre usuarios específicos que si tienen cuenta.
-#Almacenamos los resultados en una lista
-usodetwitter <- lookupUsers(c('CodereApuestas','CasinoGranMad','Eurojuego','loterias_es', 'Suertia', 'MARCAapuestas', '888pokerSpain', 'JueggingES', 'Betfair_ES', 'BetwayES', 'CasinoBcnES', 'sportium','ebingo_es','apuestasRETA','bwin_es','Paston_es','circus_es','GoldenPark_Esp','bet365_es','Interwetten_Esp','Titanbet_Espana','luckia_es','Marathonbet_es','merkurmagic','StarCasino_ES','PokerStarsSpain','wanabet_es','planetwin365es','Kirolbet_es','WilliamHillES','Yobingo','Casino777es','botemania','enracha','BingoTombola','ventura24','vivelasuerte'), includeNA=TRUE)
+#En el momento de la lectura del fichero establecemos que si se encuenta un valor perdido los asigne por NA 
+(na.strings = "NA")
+table(is.na(surveyMentalHealth$Age))
+table(is.na(surveyMentalHealth$Gender))
+table(is.na(surveyMentalHealth$Country ))
+table(is.na(surveyMentalHealth$self_employed))
+table(is.na(surveyMentalHealth$family_history))
+table(is.na(surveyMentalHealth$treatment))
+table(is.na(surveyMentalHealth$work_interfere))
+table(is.na(surveyMentalHealth$no_employees))
+table(is.na(surveyMentalHealth$remote_work))
+table(is.na(surveyMentalHealth$tech_company))
+table(is.na(surveyMentalHealth$benefits))
+table(is.na(surveyMentalHealth$care_options))
+table(is.na(surveyMentalHealth$ wellness_program))
+table(is.na(surveyMentalHealth$seek_help))
+table(is.na(surveyMentalHealth$anonymity))
+table(is.na(surveyMentalHealth$leave))
+table(is.na(surveyMentalHealth$mental_health_consequence))
+table(is.na(surveyMentalHealth$phys_health_consequence))
+table(is.na(surveyMentalHealth$coworkers))
+table(is.na(surveyMentalHealth$supervisor))
+table(is.na(surveyMentalHealth$mental_health_interview))
+table(is.na(surveyMentalHealth$phys_health_interview))
+table(is.na(surveyMentalHealth$mental_vs_physical))
+table(is.na(surveyMentalHealth$obs_consequence))
+surveyMentalHealth$Age[which(surveyMentalHealth$Age==0) ]
+
+barplot(table(surveyMentalHealth$Age))
+datos_atipicos<-subset(surveyMentalHealth[1:1], surveyMentalHealth$Age<16 | surveyMentalHealth$Age>75)
+datos_atipicos
+surveyMentalHealth_clean<-subset(surveyMentalHealth, surveyMentalHealth$Age>16 & surveyMentalHealth$Age<75)
+nrow(surveyMentalHealth_clean)
+summary(surveyMentalHealth_clean$Age)
+boxplot(surveyMentalHealth_clean$Age)
+
+#Media Aritmetica 
+Media_Age<-mean(surveyMentalHealth_clean$Age)
+
+#Mediana
+Mediana_Age<-median(surveyMentalHealth_clean$Age)
+
+#Media Recortada
+Media_Recortada_Age<-mean(surveyMentalHealth_clean$Age, trim=0.05)
+
+#Desviación estándar
+Desviacion_estandar_Age<-sd(surveyMentalHealth_clean$Age)
+
+#Rango Intercuartilico (RIC)
+RIC_Age<-IQR(surveyMentalHealth_clean$Age)
+
+#Desviación Absoluta Respecto de la Mediana
+Desviacion_Absoluta_Mediana_Age<-mad(surveyMentalHealth_clean$Age)
+
+#Tabla 
+kable(rbind(Media_Age,Mediana_Age,Media_Recortada_Age,
+            Desviacion_estandar_Age,RIC_Age,
+            Desviacion_Absoluta_Mediana_Age))
+
+#Niveles de variable Gender
+levels(surveyMentalHealth_clean$Gender)
+
+#Asignación de niveles adecuada para la variable Gender
+surveyMentalHealth_clean$Gender<-as.character(surveyMentalHealth_clean$Gender)
+surveyMentalHealth_clean$Gender<-replace(surveyMentalHealth_clean$Gender,surveyMentalHealth_clean$Gender=="Cis Female"|surveyMentalHealth_clean$Gender=="cis-female/femme"|surveyMentalHealth_clean$Gender=="f"|surveyMentalHealth_clean$Gender=="femail"|surveyMentalHealth_clean$Gender=="Femake"|surveyMentalHealth_clean$Gender=="female"|surveyMentalHealth_clean$Gender=="Female"|surveyMentalHealth_clean$Gender=="Female "|surveyMentalHealth_clean$Gender=="Female (cis)"|surveyMentalHealth_clean$Gender=="Female (trans)"|surveyMentalHealth_clean$Gender=="Woman"|surveyMentalHealth_clean$Gender=="woman","F")
+
+surveyMentalHealth_clean$Gender<-replace(surveyMentalHealth_clean$Gender,surveyMentalHealth_clean$Gender=="Male"|surveyMentalHealth_clean$Gender=="male"|surveyMentalHealth_clean$Gender=="Cis Male"|surveyMentalHealth_clean$Gender=="m"|surveyMentalHealth_clean$Gender=="Mail"|surveyMentalHealth_clean$Gender=="Make"|surveyMentalHealth_clean$Gender=="male leaning androgynous"|surveyMentalHealth_clean$Gender=="Malr"|surveyMentalHealth_clean$Gender=="msle"|surveyMentalHealth_clean$Gender=="ostensibly male, unsure what that really means"|surveyMentalHealth_clean$Gender=="something kinda male?"|surveyMentalHealth_clean$Gender=="Androgyne"|surveyMentalHealth_clean$Gender=="cis male"|surveyMentalHealth_clean$Gender=="Cis Man"|surveyMentalHealth_clean$Gender=="Guy (-ish) ^_^"|surveyMentalHealth_clean$Gender=="maile"|surveyMentalHealth_clean$Gender=="Mal"|surveyMentalHealth_clean$Gender=="Male (CIS)"|surveyMentalHealth_clean$Gender=="Male-ish"|surveyMentalHealth_clean$Gender=="Man"|surveyMentalHealth_clean$Gender=="Male ","M")
+
+surveyMentalHealth_clean$Gender<-replace(surveyMentalHealth_clean$Gender,surveyMentalHealth_clean$Gender=="A little about you"|surveyMentalHealth_clean$Gender=="Agender"|surveyMentalHealth_clean$Gender=="All"|surveyMentalHealth_clean$Gender=="Enby"|surveyMentalHealth_clean$Gender=="fluid"|surveyMentalHealth_clean$Gender=="Genderqueer"|surveyMentalHealth_clean$Gender=="Nah"|surveyMentalHealth_clean$Gender=="Neuter"|surveyMentalHealth_clean$Gender=="non-binary"|surveyMentalHealth_clean$Gender=="p"|surveyMentalHealth_clean$Gender=="queer"|surveyMentalHealth_clean$Gender=="queer/she/they"|surveyMentalHealth_clean$Gender=="Trans woman"|surveyMentalHealth_clean$Gender=="Trans-female",NA)
+
+surveyMentalHealth_clean$Gender<-as.factor(surveyMentalHealth_clean$Gender)
+levels(surveyMentalHealth_clean$Gender)
+surveyMentalHealth_clean<-subset(surveyMentalHealth_clean, surveyMentalHealth_clean$Gender!="NA")
+nrow(surveyMentalHealth_clean)
+
+#Comprobación de niveles para variable Country y resumen
+levels(surveyMentalHealth_clean$Country)
+summary(surveyMentalHealth_clean$Country)
+
+#Gráficos sobre las variables
+barplot(table(surveyMentalHealth_clean$Country), 
+        main="Paises")
+levels(surveyMentalHealth_clean$family_history)
+summary(surveyMentalHealth_clean$family_history)
+
+barplot(table(surveyMentalHealth_clean$family_history), 
+        main="Antecedentes familiares")
+levels(surveyMentalHealth_clean$treatment)
+summary(surveyMentalHealth_clean$treatment)
+
+barplot(table(surveyMentalHealth_clean$treatment), 
+        main="Ha sido tratado de alguna enfermedad mental")
+levels(surveyMentalHealth_clean$work_interfere)
+summary(surveyMentalHealth_clean$work_interfere)
+
+barplot(table(surveyMentalHealth_clean$work_interfere), 
+        main="La enfermendad mental interfiere en su trabajo")
+levels(surveyMentalHealth_clean$no_employees)
+summary(surveyMentalHealth_clean$no_employees)
+
+barplot(table(surveyMentalHealth_clean$no_employees), 
+        main="Número de empleados de la compañia u organizacion")
+levels(surveyMentalHealth_clean$remote_work)
+summary(surveyMentalHealth_clean$remote_work)
+
+barplot(table(surveyMentalHealth_clean$remote_work), 
+        main="Teletrabajo al menos el 50% del tiempo")
+levels(surveyMentalHealth_clean$tech_company)
+summary(surveyMentalHealth_clean$tech_company)
+
+barplot(table(surveyMentalHealth_clean$tech_company), 
+        main="La Organización es Tecnologica")
+levels(surveyMentalHealth_clean$benefits)
+summary(surveyMentalHealth_clean$benefits)
+
+barplot(table(surveyMentalHealth_clean$benefits), 
+        main="La Organizacion provee de beneficios de salud Mental")
+levels(surveyMentalHealth_clean$care_options)
+summary(surveyMentalHealth_clean$care_options)
+
+barplot(table(surveyMentalHealth_clean$care_options), 
+        main="Conoce Opciones de cuidado mental de su compañia médica")
+levels(surveyMentalHealth_clean$wellness_program)
+
+summary (surveyMentalHealth_clean$wellness_program)
+barplot(table(surveyMentalHealth_clean$wellness_program), 
+        main="Información del conocimiento de programas especificos")
+levels(surveyMentalHealth_clean$seek_help)
+summary (surveyMentalHealth_clean$seek_help)
+
+barplot(table(surveyMentalHealth_clean$seek_help), 
+        main="Información de recursos y ayuda desde la organización")
+levels(surveyMentalHealth_clean$anonymity)
+summary (surveyMentalHealth_clean$anonymity)
+
+barplot(table(surveyMentalHealth_clean$anonymity), 
+        main="Privacidad de beneficios sobre enfermedades mentales")
+levels(surveyMentalHealth_clean$leave)
+summary (surveyMentalHealth_clean$leave)
+
+barplot(table(surveyMentalHealth_clean$leave), 
+        main="Posibilidad de baja en enfermedades mentales")
+levels(surveyMentalHealth_clean$mental_health_consequence)
+summary (surveyMentalHealth_clean$mental_health_consequence)
+
+barplot(table(surveyMentalHealth_clean$mental_health_consequence), 
+        main="Consecuencias por hablar de salud mental")
+levels(surveyMentalHealth_clean$phys_health_consequence)
+summary (surveyMentalHealth_clean$phys_health_consequence)
+
+barplot(table(surveyMentalHealth_clean$phys_health_consequence), 
+        main="Consecuencias por hablar de salud física")
+levels(surveyMentalHealth_clean$coworkers)
+summary (surveyMentalHealth_clean$coworkers)
+
+barplot(table(surveyMentalHealth_clean$mental_health_consequence), 
+        main="Hablaria de salud mental con compañeros")
+levels(surveyMentalHealth_clean$supervisor)
+summary (surveyMentalHealth_clean$supervisor)
+
+barplot(table(surveyMentalHealth_clean$supervisor), 
+        main="Hablaria de salud mental con su jefe")
+levels(surveyMentalHealth_clean$mental_health_interview)
+summary (surveyMentalHealth_clean$mental_health_interview)
+
+barplot(table(surveyMentalHealth_clean$mental_health_interview), 
+        main="Hablaria de salud mental en una entrevista laboral")
+levels(surveyMentalHealth_clean$phys_health_interview)
+summary (surveyMentalHealth_clean$phys_health_interview)
+
+barplot(table(surveyMentalHealth_clean$mental_health_interview), 
+        main="Hablaria de salud física en una entrevista laboral")
+levels(surveyMentalHealth_clean$mental_vs_physical)
+summary (surveyMentalHealth_clean$mental_vs_physical)
+
+barplot(table(surveyMentalHealth_clean$mental_vs_physical), 
+        main="Importacia en la Organizacion de la salud mental sobre la física")
+levels(surveyMentalHealth_clean$obs_consequence)
+summary (surveyMentalHealth_clean$obs_consequence)
+
+barplot(table(surveyMentalHealth_clean$obs_consequence), 
+        main="Consecuencias laboral por padecer enfermedad mental ")
+
+#Gráfica comparativa 1
+    par(mfrow=c(1,2))
+    barplot(table(surveyMentalHealth_clean$mental_health_interview), 
+            main="Mención mental en entrevista laboral")
+    barplot(table(surveyMentalHealth_clean$phys_health_interview), 
+            main="Mención física en entrevista laboral")
+
+#Gráfica comparativa 2
+    par(mfrow=c(1,2))
+    barplot(table(surveyMentalHealth_clean$mental_health_consequence), 
+            main="Mental:¿consecuencias negativas?")
+    barplot(table(surveyMentalHealth_clean$phys_health_consequence), 
+            main="Física:¿consecuencias negativas?")
+#Calculo Media
+mean(surveyMentalHealth_clean$Age)
+
+#Calculo Mediana
+median(surveyMentalHealth_clean$Age)
+
+#Sumario de los cinco números (Mínimo, Q1, Mediana, Q3, Maximo)
+fivenum(surveyMentalHealth_clean$Age)
+
+#Diagrama de caja (Boxplot)
+boxplot(surveyMentalHealth_clean$Age, main="Box Plot Age")
+
+#Calculamos el numero de intervalor
+k_Age<- round(sqrt(length(surveyMentalHealth_clean$Age)))
+k_Age
+hist(surveyMentalHealth_clean$Age ,main="Edad individuos Observados",
+     breaks=k_Age, col="blue")
+hh_Age<-hist(surveyMentalHealth_clean$Age ,main="Edad individuos Observados",
+     breaks=k_Age, col="blue")
+hh_Age
+
+#Calculo de la función de densidad
+den_Age<- density(surveyMentalHealth_clean$Age)
+plot(den_Age ,main="Edad Individuos Observados")
+polygon(den_Age , col="blue", border="red")
+
+#Superposición de las gráficas
+hist(surveyMentalHealth_clean$Age ,main="Edad individuos Observados",
+     col="gold",freq=FALSE)
+lines(den_Age,col="blue",lwd=4)
+qqnorm(surveyMentalHealth_clean$Age)
+qqline(surveyMentalHealth_clean$Age)
+ks.test(x=surveyMentalHealth_clean$Age,"pnorm", mean(surveyMentalHealth_clean$Age), sd(surveyMentalHealth_clean$Age))
+
+lillie.test((x=surveyMentalHealth_clean$Age))
+jb.norm.test(x=surveyMentalHealth_clean$Age)
+Age_Trans<-(sqrt(sqrt(1/surveyMentalHealth_clean$Age)))
+#Calculo de la función de densidad
+den_Age_Trans<- density(Age_Trans)
+plot(den_Age_Trans ,main="Edad de los individuos Observados")
+polygon(den_Age_Trans , col="blue", border="red")
+
+#Superposición de las gráficas
+hist(Age_Trans ,main="Edad de los individuos Observados",
+     col="gold",freq=FALSE)
+lines(den_Age_Trans ,col="blue",lwd=4)
+qqnorm(Age_Trans)
+qqline(Age_Trans)
+
+lillie.test((x=Age_Trans))
+Age_Mental<-subset(surveyMentalHealth_clean$Age, surveyMentalHealth_clean$mental_vs_physical=="Yes")
+Age_Fisica<-subset(surveyMentalHealth_clean$Age, surveyMentalHealth_clean$mental_vs_physical=="No")
+Age_Desconoce<-subset(surveyMentalHealth_clean$Age, surveyMentalHealth_clean$mental_vs_physical=="Don't know")
+bartlett.test(list(Age_Mental,Age_Fisica,Age_Desconoce))
+ggplot(surveyMentalHealth_clean, aes(x = mental_vs_physical, y = Age, colour =mental_vs_physical)) + geom_boxplot() + theme_bw()
+Age_Tratamiento<-subset(surveyMentalHealth_clean$Age, surveyMentalHealth_clean$treatment=="Yes")
+Age_NTratamiento<-subset(surveyMentalHealth_clean$Age, surveyMentalHealth_clean$treatment=="No")
+bartlett.test(list(Age_Tratamiento,Age_NTratamiento))
+ggplot(surveyMentalHealth_clean, aes(x = treatment, y = Age, colour =treatment)) + geom_boxplot() + theme_bw()
+kruskal.test(Age~ treatment, data=surveyMentalHealth_clean)
+fit2=lm(Age~ mental_vs_physical, surveyMentalHealth_clean)
+aov(fit2)
+summary(aov(fit2))
+#Se guardan los cambios realizados en el fichero rodriguez_inmuebles_clean.csv
+write.csv(surveyMentalHealth_clean, file="survey_clean.csv")
 ```
-De todas estas variables, a los propósitos de este proyecto específico, hacemos un filtrado, manteniendo las 6 siguientes dentro de un conjunto de datos denominado usodetwitter_filtrado, para su fusión con el resto de tablas:
-
-* statusesCount, recoge la actividad del usuario, incluyendo retweets
-* followersCount, recoge el número de seguidores que tiene el usuario
-* friendsCount, recoge el número de usuarios a los que sigue este usuario
-* created, indica en que fecha fue creado el usuario
-* listedcount, indica el número de listas públicas de otros usuarios que han incluido a este usuario como parte de ella
-* UsuarioTwitter, variable-conexión propia que vincula al usuario con otras tablas de este proyecto, en función de su perfil en twitter.
-
-## 10.	Dataset: Dataset en formato CSV
-Puede accederse al dataset en formato CSV en el siguiente link: [operadoresDGOJTwitter.csv](https://github.com/jestebango/uoc/blob/master/data/operadoresDGOJTwitter.csv)
 <br>
 <br>
 <br>
