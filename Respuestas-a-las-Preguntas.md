@@ -89,6 +89,51 @@ Sin olvidar la peculiaridad y necesidades de cada proyecto, no todos tienen que 
 ## 2. Limpieza de los datos	
 ### 2.1. Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?
 
+Dado que el dataset, contiene las siguientes variables y preguntas asociadas a su explicación:
+* 1. Timestamp: momento de presentación de respuestas
+* 2.	Age: edad
+* 3.	Gender: género
+* 4.	Country: país
+* 5.	state: estado. ¿Si vives en los Estados Unidos, cual es el estado o el territorio donde vives?
+* 6.	self_employed: auto-empleado. ¿Es autónomo (auto-empleado)?
+* 7.	family_history: historia familiar. ¿Tiene antecedentes de enfermedad mental en la familia?
+* 8.	treatment: tratamiento. ¿Ha sido tratado por una enfermedad mental?
+* 9.	work_interfere: ¿Si tiene una enfermedad mental, siente que interfiere con su trabajo?
+* 10.	no_employees: número de empleados. ¿Cuántos empleados tiene su compañía o organización?
+* 11.	remote_work: ¿realiza teletrabajo (fuera de la oficina) al menos el 50% del tiempo?
+* 12.	tech_company: ¿su empleador primaro es una organización o empresa de tecnología?
+* 13.	benefits: ¿su empleador provee beneficios de salud mental?
+* 14.	care_options: ¿conoce las opciones de cuidado mental de la compañía médica que el empleador provee?
+* 15.	wellness_program: ¿Su empleador ha mencionado alguna vez que tiene un programa de bienestar mental para sus empleados?
+* 16.	seek_help: ¿Su empleador proporciona recursos para saber más sobre aspectos de salud mental y cómo encontrar ayuda?
+* 17.	anonymity: ¿Está protegida su privacidad si elige acogerse a ventajas de salud mental o recursos de tratamiento de abusos de substancias?
+* 18.	leave: ¿Le sería fácil, acogerse a una baja por situación de salud mental?
+* 19.	mental_health_consequence: ¿Cree que hablar de un aspecto de salud mental con su empleador, tendría consecuencias negativas?
+* 20.	phys_health_consequence: ¿Cree que hablar de un aspecto de salud física con su empleador, tendría consecuencias negativas?
+* 21.	coworkers: ¿Estaría dispuesto a hablar con sus compañeros de una aspecto de salud mental?
+* 22.	supervisor: ¿Estaría dispuesto a hablar con sus supervisores de una aspecto de salud mental?
+* 23.	mental_health_interview: ¿Mencionaría un aspecto de salud mental con un potencial empleador en una entrevista?
+* 24.	phys_health_interview: ¿Mencionaría un aspecto de salud física con un potencial empleador en una entrevista?
+* 25.	mental_vs_physical: ¿Siente que su empleador se toma la salud mental como un aspecto importante de la salud?
+* 26.	obs_consequence: ¿Ha oido u observado consecuencias negativas para sus compañeros de trabajo que se encuentren en situación de enfermedad mental en su puesto de trabajo?
+* 27.	comments: comentarios adicionales
+De estas variables, dado que algunas de ellas no son directamente asociadas al objetivo de nuestro trabajo, debido a las razones previamente expuestas, prescindimos de las siguientes 3 variables:
+* 1. Timestamp
+* 5.	state
+* 6.	comments
+Así pues, tenemos 1259 observaciones y 27 variables de las que nos quedamos con 24 variables que, a priori, podrían ser útiles para nosotros.
+
+Los campos más importantes para resolver el problema serían
+
+* 1. Age
+* 2. treatment
+* 3. mental_vs_physical
+
+En este dataset nos encontramos con un conjunto de variables que son cuantitativas y cualitativas. Las cualitativas son las que tienen su origen en características o categorías. Mientras que la variable cuantitativa hace referencia a un valor de naturaleza numérica, estas pueden ser discretas (corresponden a un valor numérico entero) y continuos (toman cualquier valor existente en un intervalo). La forma de analizar estos datos es diferente, la primera de ella es la ordenación, un dato cualitativo no puede ordenarse de manera numérica. <br>
+Para obtener información de datos cualitativos partimos de distribuciones de frecuencias, en la cual podemos observar el número de veces que sucede una categoría o nivel de la variable cualitativa. <br>
+En variables cuantitativas la distribución de frecuencia nos proporciona una zona visible más espesa donde se establecen el mayor número de observaciones y una zona más liviana donde nos encontramos con muy pocas observaciones.<br>
+En el dataset que nos ocupa la única variable cuantitativa discreta es Age el resto son variables cualitativas.<br>
+
 
 
 ### 2.2. ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos? 
