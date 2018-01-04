@@ -24,7 +24,7 @@ _[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#33-a
 ## 1.	 Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?
 
 Este dataset está formado 27 variables y 1260 observaciones. Estas variables son:<br>
-* 1.Timestamp: momento de presentación de respuestas
+* 1. Timestamp: momento de presentación de respuestas
 * 2. Age: edad
 * 3. Gender: género
 * 4. Country: país
