@@ -237,7 +237,7 @@ factores que dan lugar a esta situación son: <br>
 -Mismo tipo de dato con transformación en diferente tamaño.<br>
 -Transformación con cota de exactitud diferente.<br>
 En el caso que nos ocupa todas las variables están definidas de forma correcta. En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
-![](https://github.com/srodriguezc/uoc/blob/master/Img1.pictClipping)
+![](https://github.com/srodriguezc/uoc/blob/master/img1.tiff)
 
 ## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
 
