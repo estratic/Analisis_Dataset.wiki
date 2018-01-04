@@ -6,7 +6,7 @@ Autores y componentes del grupo:
 	Carlos E. Jiménez Gómez
 			
 Índice<br>
-**[1. Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?](#1-Descripción-del-dataset.-¿Por-que-es-importante-y-que-pregunta/problema-pretende-responder?)<br>**
+**[1. Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?](## 1.	 Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?)<br>**
 **[2. Limpieza de los datos](#2-subt%C3%ADtulo-y-descripción)<br>**
 _[2.1 Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?](#21-subt%C3%ADtulo-del-dataset)<br>_
 _[2.2 ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos?](#22-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
