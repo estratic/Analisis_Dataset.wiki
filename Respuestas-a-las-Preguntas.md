@@ -141,6 +141,40 @@ En el dataset que nos ocupa la única variable cuantitativa discreta es Age el r
 
 ### 2.2. ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos? 
 
+Tenemos 1259 observaciones. Vemos que, en primer lugar, hay niveles y valores inadecuados en algunas de las variables. Es necesario estandarizarlos.<br>
+
+Cuando hablamos de un dato cero tenemos siempre en mente una asociación a un valor numérico. No hay que olvidar que si el dato es de carácter numérico el valor cero es el que mejor se adapta.<br>
+
+Un dato vacío existe cuando se carece de observación. Este es de utilidad cuando nos encontramos con cadena de caracteres, si añadimos un espacio en blanco el dato pierde el carácter de vacío.<br>
+
+En el momento de la lectura del fichero hemos especificado na.strings = "NA" con lo cual cualquier elemento vacío ha sido rellenado con "NA".<br>
+
+Comprobamos que variables tienen datos perdidos. Las únicas variables que contienen valores vacíos son self_employed con un total de 18 (Valor TRUE) y work_Interfere con 264 (Valor TRUE). Como estas variables no son de interés para nuestro estudio hemos decido no eliminar las observaciones con valor “NA”. En caso de que hubiéramos deseado tener estas variables como parte importante del estudio hubiéramos procedido a la eliminación de los registros u observaciones donde los valores de estas variables fueran “NA”, esta decisión principalmente está fundamentada en el hecho de que son variables cualitativas.
+Las variables no_employees, family_history, remote_work, tech_company, benefits, care_options, wellness_program, y treatment no tiene NA.<br>
+
+Se entiende por dato atípico como una observación fuera de la normalidad de la variable, una observación con una desviación tan grande de las otras observaciones que incluso podemos poner en duda si ha sido producido por los mismos mecanismos que las anteriores. El punto en común es lo alejado que esta del resto de las observaciones de la variable. <br>
+
+Los motivos por los cuales aparecen los datos atípicos pueden ser:
+1. Outliers o datos atípicos cuyo origen está en la equivocación de los datos.
+2. Valores atípicos u outliers con un propósito.
+3. Valores atípicos u outliers cuyo origen son errores del muestreo.
+4. Valores atípicos u outliers de errores en la estandarización.
+5. Valores atípicos u outliers por asumir distribuciones erróneas.
+6. Valor atípico u outliers cuyo origen es el muestreo correcto de la población.
+7. Outliers o datos atípicos que proporcionan orígenes de nuevas investigaciones.<br>
+
+ Los datos atípicos pueden tener efectos peligrosos en los diferentes análisis estadísticos que realicemos, con ellos presentes se puede llegar aumentar el error de la varianza y hacer disminuir los resultados de las pruebas estadísticas.
+Las únicas variables que posee datos atípicos son Age y Gender.<br>
+
+En general, hemos acordado eliminar las observaciones cuyas respuestas no sean adecuadas dentro de los límites de lo aceptable para las preguntas formuladas, dado que, si para Age o Gender el encuestado está optando una actitud que no refleja un comportamiento serio para estas variables, entendemos que tampoco es fiable la respuesta que dé en el resto de la encuesta.<br>
+
+Así pues, eliminaremos las observaciones que contienen respuestas inadecuadas o fuera de rango aceptable.
+Para la variable Gender debería haber 2 niveles (Male, Female), cuando hay 49. Así pues, para el variable género, cambiamos sus valores correspondientes por M y F respectivamente. <br>
+
+En aquellas observaciones que no es posible determinar o que la respuesta no es adecuada procedemos a eliminar la observación en lugar de asignar NA (“A little about you”, “Agender”, “All”, “Enby”, “fluid”,”Genderqueer”, “Nah”, “Neuter”, “non-binary”,”p”,”queer”,”queer/she/they”,”Trnas woman”,”Trans-female”). Nos quedamos por tanto con 1245 observaciones.
+Exploramos a continuación los valores de la variable Age, variable cuantitativa. Dado que hemos visto que hay respuestas inadecuadas, como edades con signos negativos o valores que no pueden corresponderse con edad del encuestado, entendemos que son inadecuados y es preciso corregirlos (-29000, 329000, 1.000e+11, -1.726e+03, 5.000e+00, 8.000e+00, 1.100e+01, -1.000e+00).<br>
+
+Por tanto, del total de observaciones nos quedamos con 1240.
 
 
 ## 3.	Análisis de los datos 
