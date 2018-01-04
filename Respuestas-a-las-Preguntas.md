@@ -59,34 +59,32 @@ El dataset, de 2014 (facilitado por Open Sourcing Mental Illness), procede de un
 Para realizar un trabajo de forma correcta, el trabajador debe estar en situación de condiciones mentales normales.
 Teniendo en cuenta que la Organización Mundial de la Salud informa que la salud mental no más que una actitud de bienestar para que la persona sea capaz de desarrollar sus capacidades, de afrontar el estrés del día a día, que en su trabajo se observe una productividad y que sea capaz de aportar a la comunidad. Luego mirándolo de forma positiva, la salud mental es el pilar de un funcionamiento correcto tanto a nivel individual como a nivel comunidad.<br>
 
-No hay que olvidar que durante nuestro día a día nos encontramos con diferentes situaciones tanto a nivel persona como laboral que nos provocan estrés, esto está dentro de unos baremos de la normalidad y en ningún caso debe considerarse como un problema a tratar.<br>
+No hay que olvidar que durante nuestro día a día nos encontramos con diferentes situaciones tanto a nivel personal como laboral que nos provocan estrés, esto está dentro de unos baremos de la normalidad y en ningún caso debe considerarse como un problema a tratar.<br>
 
-El hecho de sentir estrés no es malo, siempre y cuando sea en unas cantidades que nos permitan en todo momento tener un nivel de sensatez mental adecuado y un positivo rendimiento a nivel de conducta como cognitivo. Se afirma que el estrés agudo, de poca duración, pone en predisposición el cerebro para un mejor rendimiento.<br>
+El hecho de sentir estrés no es malo, siempre y cuando sea en unas cantidades que nos permitan en todo momento tener un nivel de sensatez mental adecuado y un positivo rendimiento a nivel de conducta como cognitivo. Se afirma que el estrés agudo, de poca duración, pone en predisposición al cerebro para un mejor rendimiento.<br>
 
 Sin lugar a dudas el estrés lleva a las personas a tener problemas de salud, relaciones insuficientes y una baja productividad laboral. Con lo que conlleva aspectos negativos tanto personalmente como profesionalmente. Visiblemente esto se observa con facilidad ya que el individuo se enfada constantemente con los que están más cerca.<br>
 
 Solamente, en la Unión Europea, las enfermedades relacionadas con los músculos del esqueleto superan al estrés laboral.
-Una persona con estrés tiene los siguientes síntomas fatiga, tensión muscular, variación en el apetito, bruxismo, cambios en el estímulo sexual, mareos y dolores de cabeza. Psicológicamente estos factores pueden ser la irritabilidad, nerviosismo, falta de energía y ganas de llorar. <br>
+Una persona con estrés tiene los siguientes síntomas: fatiga, tensión muscular, variación en el apetito, bruxismo, cambios en el estímulo sexual, mareos y dolores de cabeza. Psicológicamente estos factores pueden ser la irritabilidad, nerviosismo, falta de energía y ganas de llorar. <br>
 
-La cuestión que podemos llegar a responder es si el trato es el mismo laboralmente en la enfermedad física que en la enfermedad mental.<br>
+La cuestión que podemos llegar a responder aquí es si en el entorno laboral la enfermedad física y la enfermedad mental tienen un mismo trato o consideración.<br>
 
 Pretendemos por tanto con ello responder a la siguiente pregunta/problema: ¿se trata de igual modo en el contexto laboral a las enfermedades físicas y mentales?<br>
 
-Por las variables existentes en el conjunto de datos y a partir de estas preguntas previas, deducimos que hay dos aspectos que se podrían tratar: la existencia de enfermedad mental, y las actitudes hacia ésta por las personas en el puesto de trabajo. Nosotros nos centraremos en el segundo aspecto, buscando respuestas en cuanto al trato (o consideración) de igualdad (o no) entre enfermedades físicas y enfermedades mentales.<br>
+Por las variables existentes en el conjunto de datos y a partir de estas preguntas previas, deducimos que hay dos aspectos que se podrían abordar: la existencia de enfermedad mental, y las actitudes hacia ésta por las personas en el puesto de trabajo. Nosotros nos centraremos en el segundo aspecto, buscando respuestas en cuanto al trato (o consideración) de igualdad (o no) entre enfermedades físicas y enfermedades mentales.<br>
 
-Los datos corresponden a la encuesta realizada durante el 2014. La licencia que tiene toda esta información es Creative Commons Attribution-ShareAlike 3.0 Unported License.<br>
+Los datos corresponden a la encuesta realizada durante el 2014. La información se encuentra bajo licencia Creative Commons Attribution-ShareAlike 3.0 Unported License.<br>
 
 No debemos olvidar que todo proyecto analítico en ciencia de datos tiene las siguientes fases:<br>
-* 1. Se trata de encontrar la cuestión que deseamos resolver.
-* 2. Consiste en la recogida y almacenamiento de los datos. Conocer de dónde se han extraído los datos y el formato de almacenamiento.
-* 3. Limpieza de datos. Los datos son preparados para el análisis. Para ello es muy posible que se produzca eliminaciones, transformaciones, etc.
-* 4. En esta etapa se produce el estudio de los datos y un aprendizaje de forma automática.
-* 5. Aquí nos encontramos con el estudio de establecer la forma visual más eficiente para la representación de los datos.
-* 6. Resolvemos la cuestión que se planeó en la primera fase del proyecto.
+* 1. Planteamiento de la problemática que deseamos resolver y objetivo.
+* 2. Recogida y almacenamiento de los datos.
+* 3. Limpieza y preparación de los datos.
+* 4. Análisis y estudio a partir de los datos.
+* 5. Visualización y representación.
+* 6. Conclusiones y resolución de la problemática planteada en la primera fase del proyecto.
 <br>
-Sin olvidar la peculiaridad y necesidades de cada proyecto, no todos tienen que llevar a cabo las 6 fases anteriormente nombradas de manera estricta y única. A veces es necesario que alguna fase se repita de manera iterativa.<br>
-
-
+Sin olvidar la peculiaridad y necesidades de cada proyecto, no necesariamente todos tienen que pasar por las 6 fases anteriormente nombradas de manera única, sino que a veces es necesario que alguna de las fases se repita de manera iterativa.<br>
 
 ## 2. Limpieza de los datos	
 ### 2.1. Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?
@@ -119,10 +117,11 @@ Dado que el dataset, contiene las siguientes variables y preguntas asociadas a s
 * 25.	mental_vs_physical: ¿Siente que su empleador se toma la salud mental como un aspecto importante de la salud?
 * 26.	obs_consequence: ¿Ha oido u observado consecuencias negativas para sus compañeros de trabajo que se encuentren en situación de enfermedad mental en su puesto de trabajo?
 * 27.	comments: comentarios adicionales
+<br>
 De estas variables, dado que algunas de ellas no son directamente asociadas al objetivo de nuestro trabajo, debido a las razones previamente expuestas, prescindimos de las siguientes 3 variables:
 * 1. Timestamp
 * 5.	state
-* 6.	comments
+* 6.	comments<br>
 Así pues, tenemos 1259 observaciones y 27 variables de las que nos quedamos con 24 variables que, a priori, podrían ser útiles para nosotros.
 
 Los campos más importantes para resolver el problema serían
@@ -131,13 +130,13 @@ Los campos más importantes para resolver el problema serían
 * 2. treatment
 * 3. mental_vs_physical
 
-En este dataset nos encontramos con un conjunto de variables que son cuantitativas y cualitativas. Las cualitativas son las que tienen su origen en características o categorías. Mientras que la variable cuantitativa hace referencia a un valor de naturaleza numérica, estas pueden ser discretas (corresponden a un valor numérico entero) y continuos (toman cualquier valor existente en un intervalo). La forma de analizar estos datos es diferente, la primera de ella es la ordenación, un dato cualitativo no puede ordenarse de manera numérica. <br>
+En este dataset nos encontramos con un conjunto de variables que son cuantitativas y cualitativas. Las cualitativas son las que tienen su origen en características o categorías. Mientras que la variable cuantitativa hace referencia a un valor de naturaleza numérica, pudiendo ser estas discretas (corresponden a un valor numérico entero) y continuas (toman cualquier valor existente en un intervalo). La forma de analizar estos datos es diferente. Así, por ejemplo, un dato cualitativo no puede ordenarse de manera numérica. <br>
 
-Para obtener información de datos cualitativos partimos de distribuciones de frecuencias, en la cual podemos observar el número de veces que sucede una categoría o nivel de la variable cualitativa. <br>
+Para obtener información de datos cualitativos partimos de distribuciones de frecuencias, en las cuales podemos observar el número de veces que sucede una categoría o nivel de la variable cualitativa. <br>
 
-En variables cuantitativas la distribución de frecuencia nos proporciona una zona visible más espesa donde se establecen el mayor número de observaciones y una zona más liviana donde nos encontramos con muy pocas observaciones.<br>
+En variables cuantitativas la distribución de frecuencia nos proporciona una zona visible más espesa -donde se establecen el mayor número de observaciones- y una zona más liviana -donde nos encontramos con muy pocas observaciones-.<br>
 
-En el dataset que nos ocupa la única variable cuantitativa discreta es Age el resto son variables cualitativas.<br>
+En el dataset que nos ocupa la única variable cuantitativa discreta es Age, mientras que el resto son variables cualitativas.<br>
 
 
 
@@ -145,16 +144,16 @@ En el dataset que nos ocupa la única variable cuantitativa discreta es Age el r
 
 Tenemos 1259 observaciones. Vemos que, en primer lugar, hay niveles y valores inadecuados en algunas de las variables. Es necesario estandarizarlos.<br>
 
-Cuando hablamos de un dato cero tenemos siempre en mente una asociación a un valor numérico. No hay que olvidar que si el dato es de carácter numérico el valor cero es el que mejor se adapta.<br>
+Cuando hablamos de un dato "cero" tenemos siempre en mente una asociación a un valor numérico. No hay que olvidar que si el dato es de carácter numérico el valor cero es el que mejor se adapta.<br>
 
-Un dato vacío existe cuando se carece de observación. Este es de utilidad cuando nos encontramos con cadena de caracteres, si añadimos un espacio en blanco el dato pierde el carácter de vacío.<br>
+Un elemento vacío existe cuando se carece de observación. Este es de utilidad cuando nos encontramos con cadenas de caracteres. Si añadimos un espacio en blanco, el elemento pierde el carácter de vacío.<br>
 
 En el momento de la lectura del fichero hemos especificado na.strings = "NA" con lo cual cualquier elemento vacío ha sido rellenado con "NA".<br>
 
-Comprobamos que variables tienen datos perdidos. Las únicas variables que contienen valores vacíos son self_employed con un total de 18 (Valor TRUE) y work_Interfere con 264 (Valor TRUE). Como estas variables no son de interés para nuestro estudio hemos decido no eliminar las observaciones con valor “NA”. En caso de que hubiéramos deseado tener estas variables como parte importante del estudio hubiéramos procedido a la eliminación de los registros u observaciones donde los valores de estas variables fueran “NA”, esta decisión principalmente está fundamentada en el hecho de que son variables cualitativas.
-Las variables no_employees, family_history, remote_work, tech_company, benefits, care_options, wellness_program, y treatment no tiene NA.<br>
+Comprobamos cuales son las variables que tienen datos perdidos. Las únicas variables que contienen valores vacíos son self_employed con un total de 18 (Valor TRUE) y work_Interfere con 264 (Valor TRUE). Como estas variables no son de interés para nuestro estudio hemos decido no eliminar las observaciones con valor “NA”. En caso de que hubiéramos deseado tener estas variables como parte importante del estudio hubiéramos procedido a la eliminación de los registros u observaciones donde los valores de estas variables fueran “NA”, esta decisión principalmente está fundamentada en el hecho de que son variables cualitativas.
+Las variables no_employees, family_history, remote_work, tech_company, benefits, care_options, wellness_program, y treatment no tienen elementos NA.<br>
 
-Se entiende por dato atípico como una observación fuera de la normalidad de la variable, una observación con una desviación tan grande de las otras observaciones que incluso podemos poner en duda si ha sido producido por los mismos mecanismos que las anteriores. El punto en común es lo alejado que esta del resto de las observaciones de la variable. <br>
+Se entiende por valor atípico aquel dato correspondiente a una observación, que se encuentra fuera de la normalidad de la variable. Implica una observación con una desviación grande respecto de las otras observaciones. Puede llevar incluso a poner en duda si ha sido producido por los mismos mecanismos que el resto de valores y observaciones para la variable en cuestión. Ello viene asociado al grado de separación que tiene el valor de la observación, respecto del resto de observaciones de la variable. <br>
 
 Los motivos por los cuales aparecen los datos atípicos pueden ser:
 1. Outliers o datos atípicos cuyo origen está en la equivocación de los datos.
@@ -165,19 +164,19 @@ Los motivos por los cuales aparecen los datos atípicos pueden ser:
 6. Valor atípico u outliers cuyo origen es el muestreo correcto de la población.
 7. Outliers o datos atípicos que proporcionan orígenes de nuevas investigaciones.<br>
 
- Los datos atípicos pueden tener efectos peligrosos en los diferentes análisis estadísticos que realicemos, con ellos presentes se puede llegar aumentar el error de la varianza y hacer disminuir los resultados de las pruebas estadísticas.
-Las únicas variables que posee datos atípicos son Age y Gender.<br>
+Los datos atípicos pueden tener efectos peligrosos en los diferentes análisis estadísticos que realicemos, ya que con ellos presentes se puede llegar aumentar el error de la varianza y hacer disminuir los resultados de las pruebas estadísticas.
+Las únicas variables que en nuestro caso poseen datos atípicos son Age y Gender.<br>
 
-En general, hemos acordado eliminar las observaciones cuyas respuestas no sean adecuadas dentro de los límites de lo aceptable para las preguntas formuladas, dado que, si para Age o Gender el encuestado está optando una actitud que no refleja un comportamiento serio para estas variables, entendemos que tampoco es fiable la respuesta que dé en el resto de la encuesta.<br>
+En general, hemos acordado eliminar las observaciones cuyas respuestas no sean adecuadas dentro de los límites de lo aceptable para las preguntas formuladas, dado que, si para Age o Gender el encuestado está optando una actitud que no refleja un comportamiento serio en cuanto a su respuesta para estas variables, entendemos que tampoco puede ser fiable la respuesta que dé en el resto de la encuesta.<br>
 
 Así pues, eliminaremos las observaciones que contienen respuestas inadecuadas o fuera de rango aceptable.
 Para la variable Gender debería haber 2 niveles (Male, Female), cuando hay 49. Así pues, para el variable género, cambiamos sus valores correspondientes por M y F respectivamente. <br>
 
-En aquellas observaciones que no es posible determinar o que la respuesta no es adecuada procedemos a eliminar la observación en lugar de asignar NA (“A little about you”, “Agender”, “All”, “Enby”, “fluid”,”Genderqueer”, “Nah”, “Neuter”, “non-binary”,”p”,”queer”,”queer/she/they”,”Trnas woman”,”Trans-female”). Nos quedamos por tanto con 1245 observaciones.
+En aquellas observaciones que no es posible determinar o que la respuesta no es adecuada procedemos a eliminar la observación en lugar de asignar NA (“A little about you”, “Agender”, “All”, “Enby”, “fluid”,”Genderqueer”, “Nah”, “Neuter”, “non-binary”,”p”,”queer”,”queer/she/they”,”Trnas woman”,”Trans-female”). Nos quedamos por tanto con 1245 observaciones.<br>
+
 Exploramos a continuación los valores de la variable Age, variable cuantitativa. Dado que hemos visto que hay respuestas inadecuadas, como edades con signos negativos o valores que no pueden corresponderse con edad del encuestado, entendemos que son inadecuados y es preciso corregirlos (-29000, 329000, 1.000e+11, -1.726e+03, 5.000e+00, 8.000e+00, 1.100e+01, -1.000e+00).<br>
 
 Por tanto, del total de observaciones nos quedamos con 1240.
-
 
 ## 3.	Análisis de los datos 
  
@@ -191,18 +190,25 @@ Vamos a investigar:<br>
 
 ### 3.2. Comprobación de la normalidad y homogeneidad de la varianza. Si es necesario (y posible), aplicar transformaciones que normalicen los datos
 
-El análisis de la normalidad o contrastes de normalidad, investigan cuanto de lejos está la distribución de los valores observados con respecto a una distribución normal con la misma media y desviación típica. Este estudio será realizado para la variable Age.<br>
+Queremos precisar, previamente, que los gráficos correspondientes a los estudios realizados en este apartado, se encuentran en el apartado 4 de este documento. 
+
+Entrando en el contenido de este punto, el análisis de la normalidad o contrastes de normalidad, investigan cuanto de lejos está la distribución de los valores observados con respecto a una distribución normal con la misma media y desviación típica. Este estudio será realizado para la variable Age.<br>
 Los estudios gráficos que utilizamos son Box Plot, histogramas, función de densidad, Normal Q-Q Plot, grafico para comprobar la homogeneidad de la varianza.<br>
-Realizamos el estudio de la normalidad mediante los contrastes de hipótesis. Tenemos diferentes test de hipótesis:<br>
+Realizamos el estudio de la normalidad mediante los contrastes de hipótesis. Podemos contemplar diferentes test de hipótesis:<br>
 -Test de Shapiro-Wilk: Para muestras de tamaño menor de 50<br>
 -Test de Kolmogorov-Smirnov<br>
 -Lillefors:Da por hecho que la media y la varianza son desconocidas. Se considera que cuando tenemos muestras con tamaño superior a 50 es la alternativa de Shapiro-Wilk<br>
 -Test Jarque-Bera: Esta da valor a la a lejanía que existe entre los coeficientes de asimetria y curtosis de los esperados por una distribución normal.<br>
-Todos estos test tenemos como hipótesis nula que los datos proceden de una distribución normal y la hipótesis alternativa que no lo hacen. El p-valor nos da la probabilidad de tener una distribución como la observada siempre y cuando los datos proceden de una población con distribución normal. Al estar hablando de p-valor, hay que tener en cuenta que a mayor tamaño de la muestra más finos son los test y es más sencillo encontrar evidencias en contra de H0. De igual manera, a mayor tamaño de la muestra menos sensibles son los test paramétricos en falta de normalidad.<br>
-No realizamos el test de Shapiro-Wilk ya que nuestra muestra tiene un tamaño mayor a 50.<br>
+
+En todos ellos la hipótesis nula es que los datos proceden de una distribución normal, y la hipótesis alternativa que no proceden de una distribución normal. El p-valor nos da la probabilidad de tener una distribución como la observada siempre y cuando los datos procedan de una población con distribución normal. Al estar hablando de p-valor, hay que tener en cuenta que a mayor tamaño de la muestra más finos son los test y es más sencillo encontrar evidencias en contra de H0. De igual manera, a mayor tamaño de la muestra menos sensibles son los test paramétricos en falta de normalidad.<br>
+
+No realizamos el test de Shapiro-Wilk ya que nuestra muestra tiene un tamaño superior a 50 observaciones.<br>
+
 Vamos a utilizar el test de Kolmogorov-Smirnov, para estudiar si una muestra proviene de una población con una distribución de media y desviación típica especifica.<br>
 Si no podemos asumir normalidad este hecho nos influirá en los test de hipótesis paramétricos y en los modelos de regresión luego los estimadores calculados por mínimos cuadrados no serán eficientes y tanto los intervalos de confianza de los parámetros del modelo como contrastes significativos serán únicamente aproximados y nos exactos.<br>
-Si tenemos en cuenta el teorema del límite central el cual necesita que las poblaciones de las que procede la muestra sea una normal, no las muestras. Si la muestra se distribuye según una normal está claro que la población también lo hará. Puede ocurrir que la muestra no se distribuye según una norma, pero si conocemos que la población se distribuye según una normal, entonces los contrastes paramétricos si son válidos. El Teorema del Limite Central permite simplificar los requisitos de normalidad cuando las muestras son grandes.<br>
+El Teorema del Limite Central permite simplificar los requisitos de normalidad cuando las muestras son grandes. 
+
+Si tenemos en cuenta el teorema del límite central el cual necesita que las poblaciones de las que procede la muestra sea una normal, no las muestras. Si la muestra se distribuye según una normal está claro que la población también lo hará. Puede ocurrir que la muestra no se distribuye según una distribución normal, pero si conocemos que la población se distribuye según una normal, entonces los contrastes paramétricos si son válidos. <br>
 A continuación, estudiamos la homogeneidad de la varianza u homocedasticidad, se está considerando que la varianza es constante en los diferentes niveles.<br>
 Tenemos diferentes test para evaluar la distribución de la varianza. En todos ellos estamos considerando como hipótesis nula que la varianza es la misma en todos los grupos y como hipótesis alternativa que no lo es.<br>
 -F-Test. Razón de varianzas: Es recomendado siempre y cuando se tenga la certeza de que las poblaciones se distribuyen con normalidad. Luego es muy sensible en caso de no cumplir normalidad.<br>
@@ -212,7 +218,7 @@ Tenemos diferentes test para evaluar la distribución de la varianza. En todos e
 -Test de Fligner-Killeen: Es el idóneo cuando no se cumple la condición de normalidad en las poblaciones. Es un test no paramétrico donde la comparativa de las varianzas se realizan basándonos en la mediana.<br>
 Al tener muestras de diferentes tamaños utilizaremos el test de Bartlett, aunque teniendo en cuenta los resultados anteriormente no sería el más idóneo ya que este es muy sensible si no existe normalidad.<br>
 Comencemos con el análisis de la normalidad para el la variable Age.<br>
-Observamos primero los datos de una manera gráfica, con un Boxplot, en este análisis comprobamos que existe cierta asimetría a la derecha, ya que las colas no son de igual longitud. Este gráfico fracciona los datos en 4 partes de igual frecuencia, es decir, cada grupo contiene mas o menos el mismo número de observaciones. Pero la ocupación de estos es diferente. El primer grupo (desde el valor mas pequeño hasta Q1) los valores de la variable Age donde los individuos consideran que la organización da mayor importancia a la salud mental que a la salud física va desde 18 hasta 27. El último grupo (desde Q3 hasta el máximo valor) desde 36 hasta 72. El 50% de los individuos observados tienen Age entre Q1 y Q3.<br>
+Observamos primero los datos de una manera gráfica, con un Boxplot. En este análisis comprobamos que existe cierta asimetría a la derecha, ya que las colas no son de igual longitud. Este gráfico fracciona los datos en 4 partes de igual frecuencia, es decir, cada grupo contiene mas o menos el mismo número de observaciones. Pero la ocupación de estos es diferente. El primer grupo (desde el valor mas pequeño hasta Q1) los valores de la variable Age donde los individuos consideran que la organización da mayor importancia a la salud mental que a la salud física va desde 18 hasta 27. El último grupo (desde Q3 hasta el máximo valor) desde 36 hasta 72. El 50% de los individuos observados tienen Age entre Q1 y Q3.<br>
 Al comprobar para este grupo tanto la función de densidad como su histograma confirmamos que se produce cierta asimetría a la derecha.<br>
 Vamos a utilizar también el gráfico de los cuantiles teóricos, Graficos Q-Q. Estos consisten en la comparación de los cuantiles de la distribución observada con los cuartiles teóricos de la distribución normal. Cuanto más se asemejen a una normal, más alineados están los puntos a una recta. Al observar este gráfico vemos como los puntos situados en la parte más alta (derecha) se alejan de la recta por lo tanto ya vamos con disposición de que no existe normalidad.<br>
 Si realizamos los test de normalidad de Kolmogorov-Smirnov, Lilliefors y Jarque-Bera procedemos a rechazar la hipótesis nula de normalidad ya que en todos ellos obtenemos un pvalor<0.05.<br>
@@ -231,10 +237,10 @@ No debemos olvidar el hecho de que en todo momento tenemos una variable dependie
 
 ## 4.	Representación de los resultados a partir de tablas y gráficas
 
-No debemos olvidar que la transformación entre los diferentes tipos de datos es una labor ineludible en la limpieza de datos. Hay que tener siempre en mente que estas transformaciones conllevan un riesgo principal, que no es otro que la perdida de datos al transformar un tipo de dato en otro. Recordemos que los principales
-factores que dan lugar a esta situación son: <br>
+No debemos olvidar que la transformación entre los diferentes tipos de datos es una labor ineludible en la limpieza de datos. Hay que tener siempre en mente que estas transformaciones conllevan un riesgo principal, que no es otro que la perdida de datos al transformar un tipo de dato en otro. Recordemos que los principales factores que dan lugar a esta situación son: <br>
 -Mismo tipo de dato con transformación en diferente tamaño.<br>
 -Transformación con cota de exactitud diferente.<br>
+
 En el caso que nos ocupa todas las variables están definidas de forma correcta. 
 
 En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
