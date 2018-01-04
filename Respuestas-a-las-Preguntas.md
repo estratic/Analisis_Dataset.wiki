@@ -308,7 +308,6 @@ Y de los siguientes indicadores:<br>
 * RIC_Age: 9.000000
 * Desviacion_Absoluta_Mediana_Age: 5.930400<br>
 De igual forma realizamos la representación del Box-Plot.
-![](https://github.com/srodriguezc/uoc/blob/master/img/img1 (1) - copia)
 ![](https://github.com/srodriguezc/uoc/blob/master/img/img3.tiff)
 Para el resto que son variables cualitativas se realiza un análisis gráfico mediante gráficos de barras, en los cuales podemos observar los niveles de cada variable y el número de observaciones que pertenece a cada uno de ellos.<br>
 Country
