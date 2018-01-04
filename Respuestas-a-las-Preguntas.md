@@ -23,66 +23,66 @@ _[3.3. Aplicación de pruebas estadísticas para comparar grupos de datos](#33-a
  
 ## 1.	 Descripción del dataset.  ¿Por que es importante y que pregunta/problema pretende responder?
 
-Este dataset está formado 27 variables y 1260 observaciones. Estas variables son:
-1.Timestamp: momento de presentación de respuestas
-2. Age: edad
-3. Gender: género
-4. Country: país
-5. state: estado. ¿Si vives en los Estados Unidos, cual es el estado o el territorio dónde vives?
-6. self_employed: auto-empleado. ¿Es autónomo (auto-empleado)?
-7. family_history: historia familiar. ¿Tiene antecedentes de enfermedad mental en la familia?
-8. treatment: tratamiento. ¿Ha sido tratado por una enfermedad mental?
-9. work_interfere: ¿Si tiene una enfermedad mental, siente que interfiere con su trabajo?
-10. no_employees: número de empleados. ¿Cuántos empleados tiene su compañía u organización?
-11. remote_work: ¿realiza teletrabajo (fuera de la oficina) al menos el 50% del tiempo?
-12. tech_company: ¿su empleador primario es una organización o empresa de tecnología?
-13. benefits: ¿su empleador provee beneficios de salud mental?
-14. care_options: ¿conoce las opciones de cuidado mental de la compañía médica que el empleador provee?
-15. wellness_program: ¿Su empleador ha mencionado alguna vez que tiene un programa de bienestar mental para sus empleados?
-16. seek_help: ¿Su empleador proporciona recursos para saber más sobre aspectos de salud mental y cómo encontrar ayuda?
-17. anonymity: ¿Está protegida su privacidad si elige acogerse a ventajas de salud mental o recursos de tratamiento de abusos de substancias?
-18. leave: ¿Le sería fácil, acogerse a una baja por situación de salud mental?
-19. mental_health_consequence: ¿Cree que hablar de un aspecto de salud mental con su empleador, tendría consecuencias negativas?
-20. phys_health_consequence: ¿Cree que hablar de un aspecto de salud física con su empleador, tendría consecuencias negativas?
-21. coworkers: ¿Estaría dispuesto a hablar con sus compañeros de un aspecto de salud mental?
-22. supervisor: ¿Estaría dispuesto a hablar con sus supervisores de un aspecto de salud mental?
-23. mental_health_interview: ¿Mencionaría un aspecto de salud mental con un potencial empleador en una entrevista?
-24. phys_health_interview: ¿Mencionaría un aspecto de salud física con un potencial empleador en una entrevista?
-25. mental_vs_physical: ¿Siente que su empleador se toma la salud mental como un aspecto importante de la salud?
-26. obs_consequence: ¿Ha oido u observado consecuencias negativas para sus compañeros de trabajo que se encuentren en situación de enfermedad mental en su puesto de trabajo?
-27. comments: comentarios adicionales
+Este dataset está formado 27 variables y 1260 observaciones. Estas variables son:<br>
+* 1.Timestamp: momento de presentación de respuestas
+* 2. Age: edad
+* 3. Gender: género
+* 4. Country: país
+* 5. state: estado. ¿Si vives en los Estados Unidos, cual es el estado o el territorio dónde vives?
+* 6. self_employed: auto-empleado. ¿Es autónomo (auto-empleado)?
+* 7. family_history: historia familiar. ¿Tiene antecedentes de enfermedad mental en la familia?
+* 8. treatment: tratamiento. ¿Ha sido tratado por una enfermedad mental?
+* 9. work_interfere: ¿Si tiene una enfermedad mental, siente que interfiere con su trabajo?
+* 10. no_employees: número de empleados. ¿Cuántos empleados tiene su compañía u organización?
+* 11. remote_work: ¿realiza teletrabajo (fuera de la oficina) al menos el 50% del tiempo?
+* 12. tech_company: ¿su empleador primario es una organización o empresa de tecnología?
+* 13. benefits: ¿su empleador provee beneficios de salud mental?
+* 14. care_options: ¿conoce las opciones de cuidado mental de la compañía médica que el empleador provee?
+* 15. wellness_program: ¿Su empleador ha mencionado alguna vez que tiene un programa de bienestar mental para sus empleados?
+* 16. seek_help: ¿Su empleador proporciona recursos para saber más sobre aspectos de salud mental y cómo encontrar ayuda?
+* 17. anonymity: ¿Está protegida su privacidad si elige acogerse a ventajas de salud mental o recursos de tratamiento de abusos de substancias?
+* 18. leave: ¿Le sería fácil, acogerse a una baja por situación de salud mental?
+* 19. mental_health_consequence: ¿Cree que hablar de un aspecto de salud mental con su empleador, tendría consecuencias negativas?
+* 20. phys_health_consequence: ¿Cree que hablar de un aspecto de salud física con su empleador, tendría consecuencias negativas?
+* 21. coworkers: ¿Estaría dispuesto a hablar con sus compañeros de un aspecto de salud mental?
+* 22. supervisor: ¿Estaría dispuesto a hablar con sus supervisores de un aspecto de salud mental?
+* 23. mental_health_interview: ¿Mencionaría un aspecto de salud mental con un potencial empleador en una entrevista?
+* 24. phys_health_interview: ¿Mencionaría un aspecto de salud física con un potencial empleador en una entrevista?
+* 25. mental_vs_physical: ¿Siente que su empleador se toma la salud mental como un aspecto importante de la salud?
+* 26. obs_consequence: ¿Ha oido u observado consecuencias negativas para sus compañeros de trabajo que se encuentren en situación de enfermedad mental en su puesto de trabajo?
+* 27. comments: comentarios adicionales
 
-El dataset, de 2014 (facilitado por Open Sourcing Mental Illness), procede de una encuesta que mide las actitudes sobre salud mental y la frecuencia de desórdenes mentales en puestos de trabajo extraido en un contexto de Tecnologías de Información. Es de especial interés dado que aspectos como el uso intensivo de las tecnologías de la información está dando lugar también a nuevas enfermedades, también de tipo mental, como así se pone de manifiesto en la literatura (ver, por ejemplo: Gentile, D., Coyne, S., & Bricolo, F.(2012-12-31). Pathological Technology Addictions: What Is Scientifically Known and What Remains to Be Learned. In The Oxford Handbook of Media Psychology: Oxford University Press).
+El dataset, de 2014 (facilitado por Open Sourcing Mental Illness), procede de una encuesta que mide las actitudes sobre salud mental y la frecuencia de desórdenes mentales en puestos de trabajo extraido en un contexto de Tecnologías de Información. Es de especial interés dado que aspectos como el uso intensivo de las tecnologías de la información está dando lugar también a nuevas enfermedades, también de tipo mental, como así se pone de manifiesto en la literatura (ver, por ejemplo: Gentile, D., Coyne, S., & Bricolo, F.(2012-12-31). Pathological Technology Addictions: What Is Scientifically Known and What Remains to Be Learned. In The Oxford Handbook of Media Psychology: Oxford University Press).<br>
 
 Para realizar un trabajo de forma correcta, el trabajador debe estar en situación de condiciones mentales normales.
-Teniendo en cuenta que la Organización Mundial de la Salud informa que la salud mental no más que una actitud de bienestar para que la persona sea capaz de desarrollar sus capacidades, de afrontar el estrés del día a día, que en su trabajo se observe una productividad y que sea capaz de aportar a la comunidad. Luego mirándolo de forma positiva, la salud mental es el pilar de un funcionamiento correcto tanto a nivel individual como a nivel comunidad.
+Teniendo en cuenta que la Organización Mundial de la Salud informa que la salud mental no más que una actitud de bienestar para que la persona sea capaz de desarrollar sus capacidades, de afrontar el estrés del día a día, que en su trabajo se observe una productividad y que sea capaz de aportar a la comunidad. Luego mirándolo de forma positiva, la salud mental es el pilar de un funcionamiento correcto tanto a nivel individual como a nivel comunidad.<br>
 
-No hay que olvidar que durante nuestro día a día nos encontramos con diferentes situaciones tanto a nivel persona como laboral que nos provocan estrés, esto está dentro de unos baremos de la normalidad y en ningún caso debe considerarse como un problema a tratar.
+No hay que olvidar que durante nuestro día a día nos encontramos con diferentes situaciones tanto a nivel persona como laboral que nos provocan estrés, esto está dentro de unos baremos de la normalidad y en ningún caso debe considerarse como un problema a tratar.<br>
 
-El hecho de sentir estrés no es malo, siempre y cuando sea en unas cantidades que nos permitan en todo momento tener un nivel de sensatez mental adecuado y un positivo rendimiento a nivel de conducta como cognitivo. Se afirma que el estrés agudo, de poca duración, pone en predisposición el cerebro para un mejor rendimiento.
+El hecho de sentir estrés no es malo, siempre y cuando sea en unas cantidades que nos permitan en todo momento tener un nivel de sensatez mental adecuado y un positivo rendimiento a nivel de conducta como cognitivo. Se afirma que el estrés agudo, de poca duración, pone en predisposición el cerebro para un mejor rendimiento.<br>
 
-Sin lugar a dudas el estrés lleva a las personas a tener problemas de salud, relaciones insuficientes y una baja productividad laboral. Con lo que conlleva aspectos negativos tanto personalmente como profesionalmente. Visiblemente esto se observa con facilidad ya que el individuo se enfada constantemente con los que están más cerca.
+Sin lugar a dudas el estrés lleva a las personas a tener problemas de salud, relaciones insuficientes y una baja productividad laboral. Con lo que conlleva aspectos negativos tanto personalmente como profesionalmente. Visiblemente esto se observa con facilidad ya que el individuo se enfada constantemente con los que están más cerca.<br>
 
 Solamente, en la Unión Europea, las enfermedades relacionadas con los músculos del esqueleto superan al estrés laboral.
-Una persona con estrés tiene los siguientes síntomas fatiga, tensión muscular, variación en el apetito, bruxismo, cambios en el estímulo sexual, mareos y dolores de cabeza. Psicológicamente estos factores pueden ser la irritabilidad, nerviosismo, falta de energía y ganas de llorar. 
+Una persona con estrés tiene los siguientes síntomas fatiga, tensión muscular, variación en el apetito, bruxismo, cambios en el estímulo sexual, mareos y dolores de cabeza. Psicológicamente estos factores pueden ser la irritabilidad, nerviosismo, falta de energía y ganas de llorar. <br>
 
-La cuestión que podemos llegar a responder es si el trato es el mismo laboralmente en la enfermedad física que en la enfermedad mental.
+La cuestión que podemos llegar a responder es si el trato es el mismo laboralmente en la enfermedad física que en la enfermedad mental.<br>
 
-Pretendemos por tanto con ello responder a la siguiente pregunta/problema: ¿se trata de igual modo en el contexto laboral a las enfermedades físicas y mentales?
+Pretendemos por tanto con ello responder a la siguiente pregunta/problema: ¿se trata de igual modo en el contexto laboral a las enfermedades físicas y mentales?<br>
 
-Por las variables existentes en el conjunto de datos y a partir de estas preguntas previas, deducimos que hay dos aspectos que se podrían tratar: la existencia de enfermedad mental, y las actitudes hacia ésta por las personas en el puesto de trabajo. Nosotros nos centraremos en el segundo aspecto, buscando respuestas en cuanto al trato (o consideración) de igualdad (o no) entre enfermedades físicas y enfermedades mentales.
+Por las variables existentes en el conjunto de datos y a partir de estas preguntas previas, deducimos que hay dos aspectos que se podrían tratar: la existencia de enfermedad mental, y las actitudes hacia ésta por las personas en el puesto de trabajo. Nosotros nos centraremos en el segundo aspecto, buscando respuestas en cuanto al trato (o consideración) de igualdad (o no) entre enfermedades físicas y enfermedades mentales.<br>
 
-Los datos corresponden a la encuesta realizada durante el 2014. La licencia que tiene toda esta información es Creative Commons Attribution-ShareAlike 3.0 Unported License.
+Los datos corresponden a la encuesta realizada durante el 2014. La licencia que tiene toda esta información es Creative Commons Attribution-ShareAlike 3.0 Unported License.<br>
 
-No debemos olvidar que todo proyecto analítico en ciencia de datos tiene las siguientes fases:
-1. Se trata de encontrar la cuestión que deseamos resolver.
-2. Consiste en la recogida y almacenamiento de los datos. Conocer de dónde se han extraído los datos y el formato de almacenamiento.
-3. Limpieza de datos. Los datos son preparados para el análisis. Para ello es muy posible que se produzca eliminaciones, transformaciones, etc.
-4. En esta etapa se produce el estudio de los datos y un aprendizaje de forma automática.
-5. Aquí nos encontramos con el estudio de establecer la forma visual más eficiente para la representación de los datos.
-6. Resolvemos la cuestión que se planeó en la primera fase del proyecto.
-
-Sin olvidar la peculiaridad y necesidades de cada proyecto, no todos tienen que llevar a cabo las 6 fases anteriormente nombradas de manera estricta y única. A veces es necesario que alguna fase se repita de manera iterativa.
+No debemos olvidar que todo proyecto analítico en ciencia de datos tiene las siguientes fases:<br>
+* 1. Se trata de encontrar la cuestión que deseamos resolver.
+* 2. Consiste en la recogida y almacenamiento de los datos. Conocer de dónde se han extraído los datos y el formato de almacenamiento.
+* 3. Limpieza de datos. Los datos son preparados para el análisis. Para ello es muy posible que se produzca eliminaciones, transformaciones, etc.
+* 4. En esta etapa se produce el estudio de los datos y un aprendizaje de forma automática.
+* 5. Aquí nos encontramos con el estudio de establecer la forma visual más eficiente para la representación de los datos.
+* 6. Resolvemos la cuestión que se planeó en la primera fase del proyecto.
+<br>
+Sin olvidar la peculiaridad y necesidades de cada proyecto, no todos tienen que llevar a cabo las 6 fases anteriormente nombradas de manera estricta y única. A veces es necesario que alguna fase se repita de manera iterativa.<br>
 
 
 
