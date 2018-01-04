@@ -7,7 +7,7 @@ Autores y componentes del grupo:
 			
 Índice<br>
 **[1. Descripción del dataset](#1.Descripción del dataset<br>**
-**[2. Limpieza de los datos](#2-subt%C3%ADtulo-y-descripción)<br>**
+**[2. Limpieza de los datos](#2.Limpieza-de-los-datos)<br>**
 _[2.1 Selección de los datos de interés a analizar. ¿Cuáles son los campos más relevantes para responder al problema?](#21-subt%C3%ADtulo-del-dataset)<br>_
 _[2.2 ¿Los datos contienen ceros o elementos vacíos? ¿Y valores extremos? ¿Cómo gestionarás cada uno de estos casos?](#22-descripción-ágil-del-conjunto-de-datos-por-el-subt%C3%ADtulo)<br>_
 **[3. Análisis de los datos](#3imagen-que-identifica-dataset-visualmente)<br>**
@@ -24,7 +24,7 @@ _[3.3 Aplicación de pruebas estadísticas (tantas como sea posible) para compar
 
 El juego de azar no depende de la suerte a nivel económico y social.
 
-## 2. Subtítulo y descripción	
+## 2. Limpieza de los datos	
 ### 2.1 Subtítulo del Dataset
 
 Los participantes no necesitan ni habilidad ni inteligencia. El ganar o el perder depende exclusivamente de la suerte.
