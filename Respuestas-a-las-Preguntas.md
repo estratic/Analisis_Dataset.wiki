@@ -224,10 +224,20 @@ Para el análisis de la homogeneidad de la varianza para el conjunto de la varia
 Comenzamos con la homogeneidad de la varianza, para su estudio realizamos el test de Bartlett con su resultado podemos concluir que si hay diferencias entre las varianzas de los grupos debido a que el pvalor <0.05. Este hecho también lo podemos ver gráficamente mediante un plot.<br>
 
 ### 3.3. Aplicación de pruebas estadísticas 
+El test ANOVA requiere que los datos de la muestra cumplan dos condiciones básicas: normalidad e igualdad de varianzas (homocedasticidad). Si las condiciones de ANOVA no se terminan cumpliendo, se aplica el equivalente no paramétrico de ANOVA, la prueba de Kruskal-Wallis.<br>
+
+En el caso de la edad de los individuos teniendo en cuenta si han recibido tratamiento o no relacionado con la salud mental, no se cumple la asunción de homocedasticidad por ello aplicamos el test de Kruskal-Wallis. Como el p-valor es menor de 0.05 podemos concluir que hay diferencias significativas en la edad entre el hecho de haber tenido o no tratamiento relacionado con la salud mental.<br>
+En el caso de la edad teniendo en cuenta si consideran que la organización da mayor importancia a la salud mental que a la física. Se cumple la asunción de homocedasticidad por este motivo continuamos con el estudio ANOVA de un factor (one-way ANOVA o independent samples ANOVA). En este caso no hemos encontrado ningún cambio significativo de la variable edad según la variable mental_vs_physical ya que el p-valor ha sido mayor que 0.05.<br>
+No debemos olvidar el hecho de que en todo momento tenemos una variable dependiente cuantitativa Age y las variables independientes son cualitativas (mental_vs_physical, treatment)<br>
 
 ## 4.	Representación de los resultados a partir de tablas y gráficas
 
-La materia de este conjunto no es otro que las empresas de juego de azar, con/sin actividad en el negocio on-line, cada vez es mayor su presencia y actividad en las redes sociales como Twitter. Las empresas orientan su actividad a un público objetivo específico. En este caso, las empresas de juego en España tienen, cada vez más, un terreno abonado en las redes sociales, dado que es allí donde su potencial público objetivo se encuentra también hoy día. Ello es más relevante, si cabe, dado que, con la globalización y el uso de internet, el juego online es una creciente fuente de ingresos de estas empresas, con un volumen sumamente importante. Es por ello, por lo que hemos considerado fundamental explorar la actividad de estas empresas en las redes sociales y más concretamente en Twitter.
+No debemos olvidar que la transformación entre los diferentes tipos de datos es una labor ineludible en la limpieza de datos. Hay que tener siempre en mente que estas transformaciones conllevan un riesgo principal, que no es otro que la perdida de datos al transformar un tipo de dato en otro. Recordemos que los principales
+factores que dan lugar a esta situación son: <br>
+-Mismo tipo de dato con transformación en diferente tamaño.<br>
+-Transformación con cota de exactitud diferente.<br>
+En el caso que nos ocupa todas las variables están definidas de forma correcta. En la observación de los datos atípicos de la variable Age comenzamos visualizándolos mediante la gráfica:
+![](https://github.com/srodriguezc/uoc/blob/master/Img1.pictClipping)
 
 ## 5.	Resolución del problema. A partir de los resultados obtenidos. ¿cuáles son las conclusiones? ¿Los resultados permiten responder al problema?
 
