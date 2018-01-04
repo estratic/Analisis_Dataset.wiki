@@ -289,6 +289,6 @@ kruskal.test(Age~ treatment, data=surveyMentalHealth_clean)
 fit2=lm(Age~ mental_vs_physical, surveyMentalHealth_clean)
 aov(fit2)
 summary(aov(fit2))
-#Se guardan los cambios realizados en el fichero rodriguez_inmuebles_clean.csv
+#Se guardan los cambios realizados
 write.csv(surveyMentalHealth_clean, file="survey_clean.csv")
 ```
