@@ -1,3 +1,5 @@
+En la sección <> Code se encuentra el repositorio con todos los ficheros, carpetas y documentos trabajados. A continuación, describimos los mismos, con los enlaces a las correspondientes carpetas y secciones para acceder a ellos:
+
 # [Carpeta /Analisis](https://github.com/srodriguezc/uoc/tree/master/Analisis)
 * Practica 2Codigo+Texto.Rmd              
   Código R en documento RMarkdown con la justificación de cada paso y conclusiones
