@@ -291,4 +291,144 @@ aov(fit2)
 summary(aov(fit2))
 #Se guardan los cambios realizados
 write.csv(surveyMentalHealth_clean, file="survey_clean.csv")
+
+
+
+
+
+# Importamos librerías
+library(sp)
+library(rmarkdown)
+library(raster)
+library(sf)
+library(rgdal)
+library(gdalUtils)
+library(dplyr) 
+library(tmap)
+library(ggplot2)
+library(ggmap) 
+library(mapproj)
+library (magrittr)
+library(XLConnect)
+library(XLConnectJars)
+
+# Lectura de ficheros de datos con R
+Calidad_del_aire <- read.csv("~/Dropbox/DOCUMENTOS_CARLOS/AA_MASTER_UOC/Master_Data_Science/03 Geoespacial/PRACTICA/Contaminacion/Calidad_del_aire.csv", sep=";")
+
+wb <- loadWorkbook("Estaciones.xls", create = TRUE)
+estaciones <- readWorksheet(wb, sheet = "Hoja1", startRow = 0, endRow = 26, startCol = 0, endCol =24 )
+
+#Importamos shapefile
+distritosETRS89 <- readOGR("/Users/carlos/Dropbox/DOCUMENTOS_CARLOS/AA_MASTER_UOC/Master_Data_Science/03 Geoespacial/PRACTICA/Contaminacion/DISTRITOS_ETRS89/DISTRITOS_20151002.shp")
+
+
+# Conversión de coordenadas a decimales. Función utilizada de Zanolla et al. (2018)
+
+dms2dec <- function(dms, separators = c("º", "°", "\'", "\"")) {
+  # version 1.0 (25 Sep 3013)
+  # dms: a vector (or column) of latitude or longitude in degrees-minutes-seconds-hemisfere, e.g. 41° 34' 10.956" N (with or without spaces)
+  # separators: the characters that are separating degrees, minutes and seconds in dms
+  
+  dms <- as.character(dms)
+  dms <- gsub(pattern = " ", replacement = "", x = dms)
+  for (s in separators) dms <- gsub(pattern = s, replacement = "_splitHere_", x = dms)
+  splits <- strsplit(dms, split = "_splitHere_")
+  n <- length(dms)
+  deg <- min <- sec <- hem <- vector("character", n)
+  
+  for (i in 1:n) {
+    deg[i] <- splits[[i]][1]
+    min[i] <- splits[[i]][2]
+    sec[i] <- splits[[i]][3]
+    hem[i] <- splits[[i]][4]
+  }
+  
+  dec <- as.numeric(deg) + (as.numeric(min) / 60) + (as.numeric(sec) / 3600)
+  sign <- ifelse (hem %in% c("N","E"), 1, -1)
+  dec <- sign * dec
+  
+  return(dec)
+}  # end dms2dec function 
+
+# Llamada a la función para conversión
+estaciones$lat <- dms2dec(estaciones$LATITUD)
+estaciones$lon <- dms2dec(estaciones$LONGITUD)
+estaciones$lat<-estaciones$lat*(-1)
+
+# Convertimos a factor y pedimos niveles estaciones en calidad de aire para comprobar que son las adecuadas
+Calidad_del_aire$ESTACION<-as.factor(Calidad_del_aire$ESTACION)
+levels(Calidad_del_aire$ESTACION)
+
+# Conjunto solo con NO2
+calidadNO2<-Calidad_del_aire [which(Calidad_del_aire$MAGNITUD==8),]
+
+# Creamos conjunto de datos sólo con las variables de interés
+calidad2NO2 = subset (calidadNO2, select=c(3,9,11,13,15,17,19,21,23,25,27,29,31,33,35,37,39,41,43,45,47,49,51,53,55))
+
+# Unimos los conjuntos por ESTACION, renombrando previamente para que el atributo tenga el mismo nombre
+names(calidad2NO2)[1] = "NUMERO"
+estacionesNO2<- merge(calidad2NO2,estaciones,by.x="NUMERO",by.y="NUMERO",all=T)
+
+# Calculamos máximo por estación y creamos nuevo dataset con la nueva variable
+library(dplyr)
+estacionesNO2Max<-setDF(estacionesNO2) %>% 
+  rowwise() %>% 
+  mutate(max = max(H01,H02,H03,H04,H05,H06,H07,H08,H09,H10,H11,H12,H13,H14,H15,H16,H17,H18,H19,H20,H21,H22,H23,H24))
+
+# Creamos dataset contaminacGeo con valores máximos de NO2, longitud y latitud de las estaciones
+names(estacionesNO2Max)[50]="MaximoNO2"
+names(estacionesNO2Max)[1]="Estacion_num"
+estacionesNO2Max$Estacion_num<- as.factor(estacionesNO2Max$Estacion_num)
+contaminacGeo = subset (estacionesNO2Max, select=c(49,48,1,50))
+coordEst = subset (estacionesNO2Max, select=c(49,48))
+
+#Asignamos CRS
+proj4string(distritosETRS89) <- NA_character_           # borra la informacion CRS del objeto lnd
+proj4string(distritosETRS89) <- CRS("+init=epsg:25830") # asigna un nuevo CRS 
+
+# Por el temario de estudio sabemos que WGS 84 tiene el código 4326 en EPSG. 
+# Por lo que reproyectamos con dicho código, sin aplicar las funciones previas
+#EPSG <- make_EPSG() # crear dataFrame para los codigos EPSG disponibles
+#EPSG[grepl("WGS 84", EPSG$note), ] # buscar codigo EPSG de WGS84
+## code note prj4
+## 249 4326
+distritosWGS84 <- spTransform(distritosETRS89, CRS("+init=epsg:4326")) # reproyectamos
+
+# Pedimos un mapa
+plot(distritosWGS84)
+
+# Convertimos contaminacGEO en un spatial dataframe
+contaminacEstSP <- SpatialPointsDataFrame(coordEst,contaminacGeo)
+proj4string(contaminacEstSP) <- CRS("+proj=longlat +datum=WGS84")
+plot(contaminacEstSP)
+contaminacEstSP
+
+# Realizamos la unión espacial
+library(dplyr)
+bbox(contaminacEstSP)
+bbox(distritosWGS84)
+
+ggplot(distritosWGS84)
+
+# Nos aseguramos de la reproyección adecuada
+contaminacEstSPRep <- spTransform(contaminacEstSP, CRSobj = CRS(proj4string(distritosWGS84)))
+contaminacEstSP <- contaminacEstSPRep 
+rm(contaminacEstSPRep) 
+plot(distritosWGS84) 
+points(contaminacEstSP) 
+
+# Fusionamos en un solo polígono
+distritosWGS842=distritosWGS84
+distritosWGS842$area <- st_area(distritosWGS842)
+head(st_set_geometry(distritosWGS842, NULL))
+
+# Guardamos Shapefiles
+
+writeOGR(distritosWGS84, layer = 'distritosWGS84', '/Users/carlos/Dropbox/DOCUMENTOS_CARLOS/AA_MASTER_UOC/Master_Data_Science/03 Geoespacial/PRACTICA/Contaminacion/', driver="ESRI Shapefile")
+
+writeOGR(contaminacEstSP, layer = 'contaminacEstSP', '/Users/carlos/Dropbox/DOCUMENTOS_CARLOS/AA_MASTER_UOC/Master_Data_Science/03 Geoespacial/PRACTICA/Contaminacion/', driver="ESRI Shapefile")
+
+# Guardamos dataset con los máximos, longitud y latitud
+write.table(contaminacGeo, file="contaminacGeo.csv", sep=",",row.names=FALSE)
+
 ```
